@@ -1,0 +1,115 @@
+
+## Main: May 2015 to May 2025: 711 job groups
+fo       alone      fo -29.2 (se 5.1, p 0.000)
+         with pay   fo -23.4 (se 6.6, p 0.000)
+         same group fo -17.4 (se 5.1, p 0.001)
+cut      alone      cut +8.3 (se 24.0, p 0.728)
+         with pay   cut -67.1 (se 18.4, p 0.000)
+         same group cut -9.3 (se 26.5, p 0.726)
+fo+cut   alone      fo -29.6 (se 5.1, p 0.000)  cut -6.9 (se 20.0, p 0.730)
+         with pay   fo -16.8 (se 6.6, p 0.011)  cut -44.6 (se 19.4, p 0.021)
+         same group fo -17.6 (se 5.2, p 0.001)  cut -13.1 (se 25.2, p 0.604)
+can      alone      can -16.5 (se 9.7, p 0.089)
+         with pay   can -8.4 (se 11.4, p 0.462)
+         same group can +0.1 (se 11.2, p 0.995)
+can+cut  alone      can -18.7 (se 9.0, p 0.039)  cut +16.3 (se 22.9, p 0.476)
+         with pay   can +8.1 (se 12.1, p 0.503)  cut -76.4 (se 18.6, p 0.000)
+         same group can +1.1 (se 13.3, p 0.932)  cut -9.8 (se 30.5, p 0.748)
+part     alone      part +14.5 (se 45.0, p 0.747)
+         with pay   part -111.0 (se 33.8, p 0.001)
+         same group part -20.2 (se 45.7, p 0.658)
+desk     alone      desk +6.5 (se 10.0, p 0.515)
+         with pay   desk -20.2 (se 8.0, p 0.012)
+         same group desk -5.7 (se 15.3, p 0.711)
+robot    alone      robot -11.2 (se 6.2, p 0.071)
+         with pay   robot +9.2 (se 7.6, p 0.228)
+         same group robot +3.3 (se 13.0, p 0.797)
+held-back R2 fo      0.127   with pay 0.118
+held-back R2 cut     -0.022   with pay 0.113
+held-back R2 fo+cut  0.111   with pay 0.127
+held-back R2 can     0.003   with pay 0.063
+
+## May 2015 to May 2024: 711 job groups
+fo       alone      fo -26.5 (se 5.1, p 0.000)
+         with pay   fo -19.5 (se 6.1, p 0.001)
+         same group fo -16.5 (se 4.8, p 0.001)
+cut      alone      cut +13.0 (se 22.7, p 0.567)
+         with pay   cut -56.8 (se 18.0, p 0.002)
+         same group cut -6.4 (se 24.6, p 0.794)
+fo+cut   alone      fo -26.5 (se 5.0, p 0.000)  cut -0.7 (se 19.0, p 0.972)
+         with pay   fo -13.7 (se 6.3, p 0.028)  cut -38.5 (se 19.6, p 0.050)
+         same group fo -16.7 (se 4.9, p 0.001)  cut -10.0 (se 23.5, p 0.670)
+can      alone      can -11.3 (se 9.2, p 0.216)
+         with pay   can -3.2 (se 10.6, p 0.762)
+         same group can +2.7 (se 10.3, p 0.794)
+can+cut  alone      can -13.8 (se 8.5, p 0.105)  cut +18.9 (se 21.8, p 0.385)
+         with pay   can +12.0 (se 11.3, p 0.287)  cut -70.7 (se 18.3, p 0.000)
+         same group can +3.6 (se 12.2, p 0.771)  cut -8.0 (se 28.0, p 0.775)
+part     alone      part +23.9 (se 42.6, p 0.575)
+         with pay   part -92.4 (se 33.0, p 0.005)
+         same group part -14.5 (se 42.5, p 0.734)
+desk     alone      desk +8.2 (se 9.5, p 0.388)
+         with pay   desk -16.7 (se 7.7, p 0.029)
+         same group desk -3.6 (se 14.2, p 0.803)
+robot    alone      robot -10.2 (se 6.0, p 0.088)
+         with pay   robot +10.0 (se 7.0, p 0.151)
+         same group robot +3.5 (se 11.8, p 0.768)
+held-back R2 fo      0.119   with pay 0.115
+held-back R2 cut     -0.020   with pay 0.111
+held-back R2 fo+cut  0.102   with pay 0.119
+held-back R2 can     -0.004   with pay 0.067
+
+## May 2016 to May 2025: 644 job groups
+fo       alone      fo -29.4 (se 5.8, p 0.000)
+         with pay   fo -22.8 (se 6.8, p 0.001)
+         same group fo -17.0 (se 5.3, p 0.001)
+cut      alone      cut +6.0 (se 25.2, p 0.814)
+         with pay   cut -74.4 (se 17.9, p 0.000)
+         same group cut -11.9 (se 26.3, p 0.651)
+fo+cut   alone      fo -30.0 (se 5.7, p 0.000)  cut -9.7 (se 20.7, p 0.638)
+         with pay   fo -14.7 (se 6.7, p 0.029)  cut -55.5 (se 18.7, p 0.003)
+         same group fo -17.2 (se 5.4, p 0.001)  cut -14.8 (se 24.9, p 0.554)
+can      alone      can -15.7 (se 10.0, p 0.116)
+         with pay   can -8.5 (se 11.6, p 0.468)
+         same group can +2.0 (se 10.8, p 0.857)
+can+cut  alone      can -17.4 (se 9.2, p 0.057)  cut +13.2 (se 24.1, p 0.585)
+         with pay   can +8.9 (se 12.2, p 0.465)  cut -84.3 (se 17.2, p 0.000)
+         same group can +3.2 (se 12.6, p 0.798)  cut -13.2 (se 29.6, p 0.655)
+part     alone      part +11.0 (se 46.7, p 0.814)
+         with pay   part -123.8 (se 32.8, p 0.000)
+         same group part -23.7 (se 45.2, p 0.599)
+desk     alone      desk +5.5 (se 10.6, p 0.603)
+         with pay   desk -21.9 (se 7.9, p 0.005)
+         same group desk -6.9 (se 15.4, p 0.654)
+robot    alone      robot -10.1 (se 6.6, p 0.127)
+         with pay   robot +10.2 (se 7.6, p 0.177)
+         same group robot +4.8 (se 12.5, p 0.699)
+held-back R2 fo      0.131   with pay 0.125
+held-back R2 cut     -0.025   with pay 0.136
+held-back R2 fo+cut  0.115   with pay 0.145
+held-back R2 can     0.001   with pay 0.068
+
+## Robustness, main window
+every job counts the same    fo      alone    fo -32.8 (se 4.2, p 0.000)
+                                     with pay fo -26.0 (se 6.1, p 0.000)
+every job counts the same    cut     alone    cut +32.9 (se 16.9, p 0.052)
+                                     with pay cut -38.7 (se 23.3, p 0.097)
+every job counts the same    fo+cut  alone    fo -32.2 (se 5.0, p 0.000)  cut +7.8 (se 19.1, p 0.681)
+                                     with pay fo -24.7 (se 5.6, p 0.000)  cut -19.9 (se 22.1, p 0.368)
+extreme 1% dropped each end  fo      alone    fo -27.8 (se 5.1, p 0.000)
+                                     with pay fo -21.9 (se 6.5, p 0.001)
+extreme 1% dropped each end  cut     alone    cut +8.2 (se 24.0, p 0.732)
+                                     with pay cut -64.4 (se 18.7, p 0.001)
+extreme 1% dropped each end  fo+cut  alone    fo -28.2 (se 5.1, p 0.000)  cut -6.4 (se 20.2, p 0.751)
+                                     with pay fo -15.3 (se 6.5, p 0.019)  cut -44.0 (se 19.7, p 0.026)
+no pooled job codes          fo      alone    fo -27.4 (se 4.5, p 0.000)
+                                     with pay fo -21.0 (se 5.6, p 0.000)
+no pooled job codes          cut     alone    cut -1.2 (se 17.7, p 0.944)
+                                     with pay cut -69.0 (se 15.7, p 0.000)
+no pooled job codes          fo+cut  alone    fo -27.8 (se 4.6, p 0.000)  cut -10.6 (se 14.8, p 0.472)
+                                     with pay fo -13.0 (se 5.8, p 0.027)  cut -51.5 (se 17.8, p 0.004)
+
+Coverage of 2015 employment 0.962 | all jobs grew 0.126
+growth % by fifth, lowest score first: fo [22.5, 24.7, 22.0, 1.1, -7.0]
+growth % by fifth, lowest score first: can [19.4, 13.6, 11.2, 9.0, 10.0]
+growth % by fifth, lowest score first: cut [11.4, 5.8, 14.8, 14.2, 16.8]
