@@ -1,102 +1,68 @@
-"""Backtest: did either score predict US job changes from May 2015 to May 2025?
+"""Backtest: did either score predict UK job changes from 2013 to 2026?
 
 The tests are in PLAN.md, which was written before any employment change was computed.
 """
-import sys, warnings
+import warnings
 from pathlib import Path
 import numpy as np, pandas as pd, statsmodels.api as sm
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "sources"
-sys.path.insert(0, str(ROOT / "scripts"))
-from frey_osborne import key, scores
+SRC = ROOT / "data" / "source"
 warnings.filterwarnings("ignore")
 
-number = lambda s: pd.to_numeric(s.astype(str).str.replace(",", ""), errors="coerce")
-xw = pd.read_excel(SRC / "soc_2010_to_2018.xlsx", header=None).iloc[9:, [0, 2]].dropna()
-xw = xw.apply(lambda s: s.astype(str).str.strip())
-OLD, NEW = sorted(set(xw.iloc[:, 0])), sorted(set(xw.iloc[:, 1]))
+
+def relationship(sample):
+    """Dual-coded people by SOC 2020 and SOC 2010 unit group, from ONS's relationship table."""
+    d = pd.read_excel(SRC / "soc2020_soc2010_relationship.xlsx", sheet_name="soc2020-soc2010-map_Unit")
+    d["new"] = d["SOC 2020"].ffill().str[:4]
+    base = d[d["SOC 2010"].str.strip() == "Total sample"].set_index("new")
+    d = d[d["SOC 2010"].str.match(r"^\d{4}", na=False)]
+    n = sum(d.new.map(pd.to_numeric(base[f"{s}_{sample}_base"], errors="coerce")).fillna(0)
+            * pd.to_numeric(d[f"{s}_{sample}_perc"], errors="coerce").fillna(0) for s in ("men", "women"))
+    r = pd.DataFrame({"new": d.new, "old": d["SOC 2010"].str[:4], "n": n})
+    r["share"] = r.n / r.groupby("old").n.transform("sum")      # where each old occupation's people went
+    return r[r.n > 0]
 
 
-def survey(name, level):
-    d = pd.read_csv(SRC / name, low_memory=False)
-    d = d[d[level] == "detailed"] if level else d
-    d = d.rename(columns={"Occupation Code": "OCC_CODE", "Occupation Title": "OCC_TITLE", "Employment": "TOT_EMP",
-                          "Annual Median": "A_MEDIAN", "Annual Mean": "A_MEAN"})
-    return pd.DataFrame({"code": d.OCC_CODE.astype(str).str.strip(), "title": d.OCC_TITLE, "people": number(d.TOT_EMP),
-                         "pay": number(d.A_MEDIAN).fillna(number(d.A_MEAN))}).drop_duplicates("code")
+def mean_by(d, group, value, weight):
+    d = d[d[value].notna() & d[weight].notna()]
+    return (d[value] * d[weight]).groupby(d[group]).sum() / d[weight].groupby(d[group]).sum()
 
 
-# Smallest groups of jobs that are the same in both years: join every pair of codes in the BLS crosswalk
-_parent = {}
-def root(u):
-    _parent.setdefault(u, u)
-    while _parent[u] != u:
-        u = _parent[u]
-    return u
-def join(u, v):
-    _parent[root(u)] = root(v)
+SCORES = {"fo": "frey_osborne", "can": "machines_can_do", "cut": "full"}
 
 
-# codes that the survey made up by merging official ones
-SURVEY_2015 = {"25-3097": ["25-3099"], "25-3098": ["25-3099"]}
-SURVEY_2025 = {"21-1018": ["21-1011", "21-1014"], "25-2052": ["25-2055", "25-2056"],
-               "25-9045": ["25-9042", "25-9043", "25-9049"], "51-2028": ["51-2022", "51-2023"],
-               "53-1047": ["53-1042", "53-1043", "53-1044", "53-1049"]}
-# Frey and Osborne's own merged codes
-FO_MERGED = {"25-1000": [c for c in OLD if c.startswith("25-1")], "29-1060": [c for c in OLD if c.startswith("29-106")],
-             "15-1150": ["15-1151", "15-1152"], "15-1179": ["15-1122", "15-1134", "15-1143"], "39-4831": ["39-4031", "11-9061"],
-             "45-2090": ["45-2091", "45-2092", "45-2093", "45-2099"], "13-1078": ["13-1071", "13-1074", "13-1075"],
-             "15-1799": ["15-1199"], "29-2799": ["29-2099"], "29-9799": ["29-9099", "29-9092"], "31-9799": ["31-9099", "31-9097"],
-             "47-4799": ["47-4099", "47-4090"], "49-9799": ["49-9099"], "51-9399": ["51-9199"],
-             "25-3999": ["25-3099", "25-3097", "25-3098", "25-3021"], "29-1111": ["29-1141"], "21-1799": ["21-1099"]}
+def tables(sample="census"):
+    s = pd.read_csv(ROOT / "data" / "job_scores.csv", dtype={"code": str}).set_index("code")
+    s = s.rename(columns={v: k for k, v in SCORES.items()})
+    new = pd.read_csv(SRC / "aps_soc2020.csv", dtype={"soc": str}).set_index("soc")
+    old = pd.read_csv(SRC / "aps_soc2010.csv", dtype={"soc": str}).set_index("soc")
+    r = relationship(sample)
+    keep = ["name", "pay", *SCORES]
+    moved = (r.old.map(old.y2013) * r.share).groupby(r.new).sum()
+    main = new.assign(y2013=moved).join(s[keep])
+    early = old.copy()
+    early["name"] = early.index
+    for c in ("pay", *SCORES):
+        early[c] = mean_by(r.assign(v=r.new.map(s[c])), "old", "v", "n")
+    return main, early
 
 
-def groups():
-    a, b, b24 = survey("oews_2015.csv", "OCC_GROUP"), survey("oews_2025.csv", "O_GROUP"), survey("oews_2024.csv", None)
-    for c in b.code:
-        if c not in NEW and c not in SURVEY_2025:
-            SURVEY_2025[c] = [k for k in NEW if k[:6] == c[:6]]
-    for o, n in xw.itertuples(index=False):
-        join(("old", o), ("new", n))
-    for side, merged in (("old", SURVEY_2015), ("new", SURVEY_2025)):
-        for c, parts in merged.items():
-            for k in parts:
-                join((side, c), (side, k))
-    a["g"] = [root(("old", c)) for c in a.code]
-    for d in (b, b24):
-        d["g"] = [root(("new", c)) for c in d.code]
-    f, by_code = scores(), {}
-    for r in f.itertuples():
-        for c in FO_MERGED.get(r.code, [r.code]):
-            by_code.setdefault(c, r.score)
-    by_title = dict(zip(f.title.map(key), f.score))
-    a["fo"] = [by_code.get(c, by_title.get(key(t), np.nan)) for c, t in zip(a.code, a.title)]
-    f["g"] = [root(("old", c)) for c in f.code]
-    ours = pd.read_csv(ROOT / "data" / "job_scores.csv")
-    ours["g"] = [root(("new", c[:7])) for c in ours.code]
-
-    def average(d, v):
-        d = d[d[v].notna()]
-        return (d[v] * d.people).groupby(d.g).sum() / d.people.groupby(d.g).sum()
-
-    big = a.sort_values("people").groupby("g")
-    G = pd.DataFrame({"title": big.title.last(), "code": big.code.last(), "e15": a.groupby("g").people.sum(),
-                      "e16": f.groupby("g").employed_2016.sum(), "e24": b24.groupby("g").people.sum(),
-                      "e25": b.groupby("g").people.sum(), "n15": a.groupby("g").size(), "n25": b.groupby("g").size()})
-    G["fo"], G["pay"] = average(a, "fo"), average(a, "pay")
-    for new, old in (("can", "machines_can_do"), ("robot", "robots_can_do"), ("cut", "full"), ("part", "partial")):
-        G[new] = average(ours, old)
-    G.loc[~(G.e16 / G.e15).between(.5, 2), "e16"] = np.nan   # 2016 file covers only part of the group
-    G["desk"] = G.can - G.robot
-    G["log_pay"], G["major"] = np.log(G.pay), G.code.str[:2]
-    return G
-
-
-def window(G, start, end):
-    d = G.dropna(subset=[start, end, "fo", "can", "cut", "log_pay"]).copy()
-    d["y"], d["w"] = 100 * np.log(d[end] / d[start]), d[start]
+def window(d, start, end, floor=5000):
+    d = d.dropna(subset=[start, end, "pay", *SCORES])
+    d = d[(d[start] >= floor) & (d[end] > 0)].copy()
+    d["y"], d["w"], d["log_pay"], d["major"] = 100 * np.log(d[end].astype(float) / d[start].astype(float)), d[start].astype(float), np.log(d.pay), d.index.str[0]
     return d
+
+
+def pooled(d, start, end):
+    """The same data in ONS's three-digit groups."""
+    d = d.dropna(subset=[start, end, "pay", *SCORES]).copy()
+    d["g"], d["w0"] = d.index.str[:3], d[start].astype(float)
+    out = d.groupby("g")[[start, end]].sum()
+    for c in ("pay", *SCORES):
+        out[c] = mean_by(d, "g", c, "w0")
+    return window(out, start, end)
 
 
 def regress(d, xs, pay=False, major=False):
@@ -108,7 +74,7 @@ def regress(d, xs, pay=False, major=False):
 
 
 def held_back_r2(d, xs, pay=False, repeats=50):
-    """Weighted R2 on jobs left out of the fit: 10 folds, repeated."""
+    """Weighted R2 on occupations left out of the fit: 10 folds, repeated."""
     X = np.column_stack([np.ones(len(d))] + [d[x] for x in xs + (["log_pay"] if pay else [])])
     y, w = d.y.to_numpy(), d.w.to_numpy()
     s, out = np.sqrt(w), []
@@ -123,30 +89,39 @@ def held_back_r2(d, xs, pay=False, repeats=50):
     return float(np.mean(out))
 
 
+def by_fifth(d, x, start, end):
+    s = d.sort_values(x)
+    fifth = ((s.w.cumsum() - s.w / 2) / s.w.sum() * 5).astype(int)
+    return [round(float(100 * (g[end].sum() / g[start].sum() - 1)), 1) for _, g in s.groupby(fifth)]
+
+
 if __name__ == "__main__":
-    G = groups()
-    for name, start, end in (("Main: May 2015 to May 2025", "e15", "e25"), ("May 2015 to May 2024", "e15", "e24"),
-                             ("May 2016 to May 2025", "e16", "e25")):
-        d = window(G, start, end)
-        print(f"\n## {name}: {len(d)} job groups")
-        for xs in (["fo"], ["cut"], ["fo", "cut"], ["can"], ["can", "cut"], ["part"], ["desk"], ["robot"]):
+    main, early = tables()
+    print("2013 total before and after the move to SOC 2020:", early.y2013.sum(), round(main.y2013.sum()))
+    sets = (("Main: 2013 to Jul 2025-Jun 2026", main, "y2013", "y2026"), ("2013 to 2019, SOC 2010", early, "y2013", "y2019"),
+            ("2021 to Jul 2025-Jun 2026, SOC 2020", main, "y2021", "y2026"), ("Placebo: 2004 to 2013, SOC 2010", early, "y2004", "y2013"))
+    for name, t, start, end in sets:
+        d = window(t, start, end)
+        print(f"\n## {name}: {len(d)} occupations, {d.w.sum() / t[start].sum():.1%} of people at the start, all grew {d[end].sum() / d[start].sum() - 1:.1%}")
+        for xs in (["fo"], ["cut"], ["fo", "cut"], ["can"]):
             print(f"{'+'.join(xs):8} alone      {regress(d, xs)}")
             print(f"{'':8} with pay   {regress(d, xs, pay=True)}")
             print(f"{'':8} same group {regress(d, xs, major=True)}")
         for xs in (["fo"], ["cut"], ["fo", "cut"], ["can"]):
             print(f"held-back R2 {'+'.join(xs):7} {held_back_r2(d, xs):.3f}   with pay {held_back_r2(d, xs, True):.3f}")
-    d = window(G, "e15", "e25")
+        for x in SCORES:
+            print("growth % by fifth, lowest score first:", x, by_fifth(d, x, start, end))
+        h = d[d.fo > .7]
+        print(f"jobs they scored over 0.7 grew {h[end].sum() / h[start].sum() - 1:.1%}; share of those people in jobs that halved {h.w[h[end] < h[start] / 2].sum() / h.w.sum():.1%}")
     print("\n## Robustness, main window")
-    one = d.assign(w=1.0)
-    trimmed = d[d.y.between(*d.y.quantile([.01, .99]))]
-    single = d[(d.n15 == 1) & (d.n25 == 1)]
-    for name, q in (("every job counts the same", one), ("extreme 1% dropped each end", trimmed), ("no pooled job codes", single)):
+    d = window(main, "y2013", "y2026")
+    lfs = window(tables("lfs")[0], "y2013", "y2026")
+    minor = pooled(main, "y2013", "y2026")
+    checks = (("every occupation counts the same", d.assign(w=1.0)), ("extreme 1% dropped each end", d[d.y.between(*d.y.quantile([.01, .99]))]),
+              ("shares from the LFS sample", lfs), (f"{len(minor)} three-digit groups", minor))
+    for name, q in checks:
         for xs in (["fo"], ["cut"], ["fo", "cut"]):
-            print(f"{name:28} {'+'.join(xs):7} alone    {regress(q, xs)}")
-            print(f"{'':28} {'':7} with pay {regress(q, xs, pay=True)}")
-    print("\nCoverage of 2015 employment", round(d.e15.sum() / G.e15.sum(), 3), "| all jobs grew", round(d.e25.sum() / d.e15.sum() - 1, 3))
-    for x in ("fo", "can", "cut"):
-        s = d.sort_values(x)
-        fifth = ((s.e15.cumsum() - s.e15 / 2) / s.e15.sum() * 5).astype(int)
-        print("growth % by fifth, lowest score first:", x, [round(float(100 * (g.e25.sum() / g.e15.sum() - 1)), 1) for _, g in s.groupby(fifth)])
-    d.sort_values("e15", ascending=False).drop(columns=["w", "log_pay"]).round(4).to_csv(ROOT / "backtest" / "groups_2015_2025.csv", index=False)
+            print(f"{name:32} {'+'.join(xs):7} alone    {regress(q, xs)}")
+            print(f"{'':32} {'':7} with pay {regress(q, xs, pay=True)}")
+        print(f"{'':32} held-back R2: fo {held_back_r2(q, ['fo']):.3f}, both {held_back_r2(q, ['fo', 'cut']):.3f}; with pay {held_back_r2(q, ['fo'], True):.3f}, {held_back_r2(q, ['fo', 'cut'], True):.3f}")
+    d.sort_values("y2013", ascending=False).drop(columns=["w", "log_pay"]).round(4).to_csv(ROOT / "backtest" / "occupations_2013_2026.csv")

@@ -1,5 +1,5 @@
 // Task-based model of a job. Every cost is relative to today's cost of the same work.
-const DEFAULTS={robots:false,years:0,drop:.03,learn:.02,review:.27,strict:2.1,gather:.19,brief:15,size:1,loss:0,compute:10,load:1.4,sigma:.5,eta:1,take:1,partial:false,hard:false,freq:false};
+const DEFAULTS={robots:false,years:0,drop:.03,learn:.02,review:.27,strict:2.1,gather:.19,brief:15,size:1,loss:0,compute:7.5,load:1.3,sigma:.5,eta:1,take:1,partial:false,hard:false,freq:false};
 // One tested task: human time (tau) and full cost (c) with AI, as shares of doing it by hand.
 function taskCost(t,wage,p){
   let k=p.hard?6:3; if(t[k]==null)k=p.hard?3:6; if(t[k]==null)return null;

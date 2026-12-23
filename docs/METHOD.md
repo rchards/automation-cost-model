@@ -1,5 +1,11 @@
 # Method
 
+## From US jobs to UK occupations
+
+The AI tests and robot ratings are on US jobs. Each of 410 UK occupations (SOC 2020 unit groups) is a weighted mix of the US jobs it is linked to, using the 791 links in `data/source/crosswalk_uk_us.csv`. Those links come from [onet-tasks-uk](https://github.com/rchards/onet-tasks-uk), where the way they were made is described. A UK occupation takes over the tasks, time shares and results of its US jobs in proportion to the weights. Frey and Osborne's scores are averaged the same way.
+
+UK employment is people in work from July 2025 to June 2026. Pay is the median per hour in 2026, provisional, for employees. For eight occupations with no published figure, it is the average of the closest group. Two occupations too small for the survey to publish are set at 3,000 people. The armed forces are left out, because the US data has no military tasks.
+
 ## Each task
 
 With AI, a person still gathers the files, writes the brief, reviews what comes back and repairs it. Two ratios follow for each of the tested computer tasks, both relative to doing it by hand:
@@ -34,7 +40,9 @@ The study does not publish costs by task. The model fits one log-normal spread o
 | Working time, if they fall 70% | 10% | 9.0% |
 | Physical work cheaper around 2085 (3% a year, 2% of the rest learned a year) | half of it | 60% of it |
 
-The typical robot costs 4.6 times a person, less where pay is high.
+The typical robot costs 4.6 times a person in the US, less where pay is high.
+
+The points are for the US. The UK version keeps the fitted spread and assumes a robot costs the same here, at $1.34 to the pound (the Bank of England average for 2026 so far, rounded). UK pay and employer costs are lower, so the typical robot costs about 5.4 times a person. By this measure robots are cheaper for 0.1% of UK work today.
 
 ## Spending the savings
 
@@ -44,14 +52,14 @@ The typical robot costs 4.6 times a person, less where pay is high.
 
 | Input | Default | Range in the runs | Source |
 |:---|---:|---:|:---|
-| Hours and repair time by task | 5,324 tasks | as measured | onet-tasks. AI estimates |
+| Hours and repair time by task | 3,585 tasks | as measured | onet-tasks. AI estimates |
 | Gathering files | 19% of task time | 14–26% | onet-tasks, 240 assignments. AI estimate |
 | Briefing | 15 minutes | 5–45 | onet-tasks |
 | Review | 27% of task time | 5–60% | 109 of 404 minutes, GDPval's experts, quoted by onet-tasks |
 | Grader strictness | 2.1× repair time | 1–5× | Neutral outside judge on 70 assignments |
 | Task size | 1× | 0.2–1.2× | People bring Claude tasks about a fifth of the size |
-| Cost of a missed mistake | $0 | $0–500 | Assumption |
-| AI bill per task | $10 | $1–10 | Ceiling stated by onet-tasks |
+| Cost of a missed mistake | £0 | £0–370 | Assumption |
+| AI bill per task | £7.50 | £0.75–7.50 | Ceiling of $10 stated by onet-tasks |
 | Task substitution `σ` | 0.5 | 0.1–0.95 | Acemoglu (2024), from Humlum |
 | Demand `η` | 1 | 0.2–2 | Assumption |
 | Take-up | 100% | 20–100% (partial), 100% (full) | Assumption |
@@ -59,14 +67,16 @@ The typical robot costs 4.6 times a person, less where pay is high.
 | Fall in robot costs | 3% a year | 0–12% | Robot study, widened |
 | Robots learn, share of remaining tasks a year | 2% | 1–4% | Robot study, widened |
 | Years ahead | | 10–20 | To match Frey and Osborne's horizon |
-| Employer on-costs | 1.4× pay | fixed | Assumption |
+| Employer on-costs | 1.3× pay | fixed | Assumption: 15% National Insurance above £5,000, pension, paid leave |
 
 Half the variance of each input is shared by all jobs in a run, and half is the job's own.
 
 ## Matching the scores
 
-Frey and Osborne used the 2010 job list. 867 of 923 jobs match, covering 94% of people. Most match by code or title. The rest use the hand matches in `data/frey_osborne_job_match.csv`, some of them to a broader or similar older job.
+Frey and Osborne used the 2010 US job list. 867 of the 923 US jobs match, most by code or title. The rest use the hand matches in `data/frey_osborne_job_match.csv`, some of them to a broader or similar older job. Through the links, 403 of 410 UK occupations get a score, covering 97% of people.
+
+This puts 30% of UK workers above 0.7. The [published UK figure](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/articles/theprobabilityofautomationinengland/2011and2017) from the same method is 35%, on an older job mix and with other matching.
 
 ## One correction to the source data
 
-The study's table gives Legislators 3,904,100 people, which is the total for all top executives. This model uses 13,500, the total less the two other jobs in that group.
+The study's table gives Legislators 3,904,100 people, which is the total for all top executives. The robot fit, which uses US employment, takes 13,500 instead.

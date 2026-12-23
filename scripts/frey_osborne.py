@@ -1,4 +1,4 @@
-"""Matches Frey and Osborne's 702 scores (2010 job list) to today's O*NET jobs (2018 list)."""
+"""Matches Frey and Osborne's 702 scores (2010 job list) to today's O*NET jobs (2018 list), then to UK occupations."""
 from pathlib import Path
 import numpy as np, pandas as pd
 
@@ -38,3 +38,14 @@ def match(jobs):
         return sum(score[c] * people[c] for c in ks) / sum(people[c] for c in ks)
 
     return pd.Series([one(c, n) for c, n in zip(jobs.code, jobs.name)], index=jobs.index)
+
+
+def uk_scores(codes):
+    """The average score of the US jobs each UK occupation is linked to."""
+    jobs = pd.read_csv(ROOT / "sources" / "jobs.csv")[["job_code", "job"]].set_axis(["code", "name"], axis=1)
+    score = dict(zip(jobs.code, match(jobs)))
+    link = pd.read_csv(ROOT / "data" / "source" / "crosswalk_uk_us.csv", dtype={"soc2020": str})
+    link["score"] = link.onet_code.map(score)
+    link = link.dropna(subset=["score"])
+    mean = (link.score * link.weight).groupby(link.soc2020).sum() / link.weight.groupby(link.soc2020).sum()
+    return pd.Series([mean.get(c, np.nan) for c in codes], index=codes.index)

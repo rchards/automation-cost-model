@@ -1,7 +1,8 @@
-"""Builds site/data.json: one row per US job and one per tested computer task.
+"""Builds site/data.json: one row per UK occupation (SOC 2020) and one per tested computer task in it.
 
-Joins the onet-tasks study to Anthropic's robot exposure ratings, and fits the spread of
-robot costs to the four points that the robot study publishes.
+Joins the onet-tasks study to Anthropic's robot exposure ratings, both on US jobs, then builds each UK
+occupation as a weighted mix of the US jobs it is linked to, with UK pay and employment. The spread of
+robot costs is fitted to the points that the robot study publishes for the US, then moved to UK pay.
 """
 import json, re
 from pathlib import Path
@@ -11,6 +12,8 @@ from scipy.stats import norm
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC, OUT = ROOT / "sources", ROOT / "site" / "data.json"
+DOLLARS = 1.34      # dollars per pound, Bank of England average for 2026 to 21 December, rounded
+ON_COSTS = {"us": 1.4, "uk": 1.3}   # employer cost as a multiple of pay, assumptions
 LEGISLATORS = 13500  # the study shows 3.9m, the total for all top executives; less the two other jobs in that group
 
 
@@ -103,9 +106,54 @@ def fit_robot_costs(rows):
     return {"mu": round(mu, 4), "s": round(s, 4), "wage": round(ref, 3)}
 
 
+def uk_jobs():
+    """UK occupations with a link to at least one US job, with people in employment and median hourly pay."""
+    key = {"soc2020": str}
+    link = pd.read_csv(ROOT / "data" / "source" / "crosswalk_uk_us.csv", dtype=key)
+    pay = pd.read_csv(ROOT / "data" / "source" / "ashe_2026_table14.csv", dtype=key).set_index("soc2020")
+    people = pd.read_csv(ROOT / "data" / "source" / "aps_soc2020.csv", dtype={"soc": str}).set_index("soc")
+    U = pd.DataFrame({"job": pay.title.str.strip(), "pay": pay.median_pay_per_hour, "people": people.y2026})
+    U = U[U.index.isin(link.soc2020)].sort_index()
+    U["people"] = U.people.fillna(3000)         # two occupations too small for the survey to publish
+    U["pay_estimated"] = U.pay.isna()           # ONS holds back pay for a few: use the closest group's average
+    for digits in (3, 2, 1):
+        group = U.index.str[:digits]
+        ok = U.pay.where(~U.pay_estimated)
+        mean = (ok * U.people).groupby(group).sum() / U.people.where(ok.notna()).groupby(group).sum()
+        U["pay"] = U.pay.fillna(pd.Series(group, U.index).map(mean))
+    return U, link
+
+
+MAJOR = dict(zip("123456789", ("Managers and directors", "Professional", "Associate professional", "Administrative and secretarial",
+             "Skilled trades", "Caring, leisure and other service", "Sales and customer service", "Plant and machine operatives", "Elementary")))
+
+
+def mix(us_rows, us_tasks, U, link):
+    """Each UK occupation as the weighted mix of its US jobs."""
+    at = {r[0]: i for i, r in enumerate(us_rows)}
+    link = link[link.onet_code.isin(at) & link.soc2020.isin(U.index)].copy()
+    link["weight"] /= link.groupby("soc2020").weight.transform("sum")
+    by_job = {}
+    for t in us_tasks:
+        by_job.setdefault(t[0], []).append(t)
+    jobs, tasks = [], []
+    for i, (soc, u) in enumerate(U.iterrows()):
+        mine = [(at[c], w) for c, w in link[link.soc2020 == soc][["onet_code", "weight"]].itertuples(index=False)]
+        shares = [round(sum(w * us_rows[k][q] for k, w in mine), 5) for q in range(5, 11)]
+        jobs.append([soc, u.job, MAJOR[soc[0]], round(u.pay, 2), int(u.people)] + shares)
+        for k, w in mine:
+            tasks += [[i, round(t[1] * w, 5), round(t[2] * w, 5)] + t[3:] for t in by_job.get(k, [])]
+    return jobs, tasks
+
+
 if __name__ == "__main__":
-    jobs, tasks = load()
-    rows = job_rows(jobs, tasks)
-    out = {"jobs": rows, "tasks": task_rows(jobs, tasks), "robot": fit_robot_costs(rows)}
-    OUT.write_text(json.dumps(out, separators=(",", ":"), ensure_ascii=False))
-    print(len(rows), "jobs,", len(out["tasks"]), "tasks ->", OUT)
+    us_jobs, us_task_table = load()
+    us_rows = job_rows(us_jobs, us_task_table)
+    robot = fit_robot_costs(us_rows)
+    # same robot, same price everywhere: find the UK pay at which an hour of work costs an employer as much
+    robot["wage"] = round(robot["wage"] * ON_COSTS["us"] / ON_COSTS["uk"] / DOLLARS, 3)
+    U, link = uk_jobs()
+    jobs, tasks = mix(us_rows, task_rows(us_jobs, us_task_table), U, link)
+    OUT.write_text(json.dumps({"jobs": jobs, "tasks": tasks, "robot": robot}, separators=(",", ":"), ensure_ascii=False))
+    print(len(jobs), "occupations,", len(tasks), "task rows,",
+          round(U.people.sum() / 1e6, 2), "m people, pay estimated for", int(U.pay_estimated.sum()), robot)

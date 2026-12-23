@@ -1,4 +1,4 @@
-"""Ranges for every job: 4,000 runs of the task model with every uncertain input drawn from a range.
+"""Ranges for every UK occupation: 4,000 runs of the task model with every uncertain input drawn from a range.
 
 Writes site/risk.json (what the page reads) and data/job_scores.csv (the same, with headings).
 Half the variance of each input is shared by all jobs and half is the job's own.
@@ -7,13 +7,14 @@ import json
 from pathlib import Path
 import numpy as np, pandas as pd
 from scipy.stats import norm, spearmanr, triang
-from frey_osborne import match
+from frey_osborne import uk_scores
 
 ROOT = Path(__file__).resolve().parents[1]
 D = json.loads((ROOT / "site" / "data.json").read_text())
 J = pd.DataFrame(D["jobs"], columns="code name family pay people part part_i robot robot_i cannot cannot_i".split())
 N, PEOPLE, PAY = len(J), J.people.to_numpy(float), J.pay.to_numpy(float)
-WAGE = PAY * 1.4                                    # employer on-costs, an assumption
+WAGE = PAY * 1.3                                    # National Insurance, pension and paid leave, an assumption
+DOLLARS = 1.34                                      # dollars per pound
 MIXED, CAN, CANNOT = (J[c].to_numpy(float) for c in ("part", "robot", "cannot"))
 RB = D["robot"]
 _t = [t for t in D["tasks"] if t[3] is not None or t[6] is not None]
@@ -41,8 +42,8 @@ def draw(seed, runs, take_up=(.2, 1), mixed=(0, 1), robots=True, years=(10, 20))
         z = np.sqrt(.5) * rng.standard_normal((15, 1)) + np.sqrt(.5) * rng.standard_normal((15, N))
         U = norm.cdf(z)
         review, strict, gather = tri(U[0], .05, .27, .6), tri(U[1], 1, 2.1, 5), tri(U[2], .14, .19, .26)
-        brief, size, miss = tri(U[3], 5, 15, 45) / 60, .2 * 6 ** U[4], tri(U[5], 0, 1, 500)
-        bill, sigma, eta = tri(U[6], 1, 5, 10), uni(U[7], .1, .95), uni(U[8], .2, 2)
+        brief, size, miss = tri(U[3], 5, 15, 45) / 60, .2 * 6 ** U[4], tri(U[5], 0, 1, 500) / DOLLARS
+        bill, sigma, eta = tri(U[6], 1, 5, 10) / DOLLARS, uni(U[7], .1, .95), uni(U[8], .2, 2)
         take, mix = uni(U[9], *take_up), uni(U[10], *mixed)
         # each tested computer task: human time and full cost with AI, as shares of doing it by hand
         q = lambda x: x[JOB]
@@ -78,7 +79,7 @@ def draw(seed, runs, take_up=(.2, 1), mixed=(0, 1), robots=True, years=(10, 20))
 
 
 if __name__ == "__main__":
-    J["frey_osborne"] = match(J)
+    J["frey_osborne"] = uk_scores(J.code)
     J["machines_can_do"] = (COMPUTER + MIXED + CAN).clip(max=1)
     J["robots_can_do"] = CAN
     total = lambda a: np.quantile((a * PEOPLE).sum(1) / PEOPLE.sum(), [.1, .5, .9]).round(3)
@@ -92,7 +93,16 @@ if __name__ == "__main__":
               "rank correlation with Frey-Osborne", round(spearmanr(J.frey_osborne[known], J[name][known])[0], 3))
     print("machines can do", round(np.average(J.machines_can_do, weights=PEOPLE), 3),
           "| people in jobs over 0.7", round(PEOPLE[J.machines_can_do > .7].sum() / PEOPLE.sum(), 3),
+          "| people in jobs Frey and Osborne put over 0.7", round(PEOPLE[J.frey_osborne > .7].sum() / PEOPLE[known].sum(), 3),
+          "| scored", round(PEOPLE[known].sum() / PEOPLE.sum(), 4),
           "| rank correlation", round(spearmanr(J.frey_osborne[known], J.machines_can_do[known])[0], 3))
+    order = np.argsort(PAY, kind="stable")
+    fifth = np.empty(N, int)
+    fifth[order] = np.minimum((np.cumsum(PEOPLE[order]) - PEOPLE[order] / 2) / PEOPLE.sum() * 5, 4).astype(int)
+    for k in range(5):
+        i = fifth == k
+        print("pay group", k + 1, [round(float(np.average(J[c][i & known], weights=PEOPLE[i & known])), 3)
+                                   for c in ("frey_osborne", "machines_can_do", "full", "partial")])
     cols = ["frey_osborne", "machines_can_do", "partial", "partial_low", "partial_high", "partial_over_25",
             "partial_over_50", "full", "full_low", "full_high", "robots_can_do"]
     rows = [[None if x != x else round(float(x), 3) for x in r] for r in J[cols].to_numpy()]

@@ -1,0 +1,792 @@
+soc2020,uk_job,onet_code,us_job,weight
+1111,Chief executives and senior officials,11-1011.00,Chief Executives,0.5
+1111,Chief executives and senior officials,11-1021.00,General and Operations Managers,0.5
+1112,Elected officers and representatives,11-1031.00,Legislators,1.0
+1121,Production managers and directors in manufacturing,11-3051.00,Industrial Production Managers,1.0
+1122,Production managers and directors in construction,11-9021.00,Construction Managers,1.0
+1123,Production managers and directors in mining and energy,11-3051.00,Industrial Production Managers,0.5
+1123,Production managers and directors in mining and energy,11-3051.02,Geothermal Production Managers,0.125
+1123,Production managers and directors in mining and energy,11-9199.09,Wind Energy Operations Managers,0.125
+1123,Production managers and directors in mining and energy,11-3051.06,Hydroelectric Production Managers,0.125
+1123,Production managers and directors in mining and energy,11-3051.04,Biomass Power Plant Managers,0.125
+1131,Financial managers and directors,11-3031.00,Financial Managers,0.5
+1131,Financial managers and directors,11-3031.01,Treasurers and Controllers,0.5
+1132,"Marketing, sales and advertising directors",11-2021.00,Marketing Managers,0.5
+1132,"Marketing, sales and advertising directors",11-2011.00,Advertising and Promotions Managers,0.25
+1132,"Marketing, sales and advertising directors",11-2022.00,Sales Managers,0.25
+1133,Public relations and communications directors,11-2032.00,Public Relations Managers,1.0
+1134,Purchasing managers and directors,11-3061.00,Purchasing Managers,1.0
+1135,Charitable organisation managers and directors,11-2033.00,Fundraising Managers,0.5
+1135,Charitable organisation managers and directors,11-9151.00,Social and Community Service Managers,0.25
+1135,Charitable organisation managers and directors,11-1021.00,General and Operations Managers,0.25
+1136,Human resource managers and directors,11-3121.00,Human Resources Managers,0.5
+1136,Human resource managers and directors,11-3111.00,Compensation and Benefits Managers,0.25
+1136,Human resource managers and directors,11-3131.00,Training and Development Managers,0.25
+1137,Information technology directors,11-3021.00,Computer and Information Systems Managers,1.0
+1139,Functional managers and directors n.e.c.,11-3012.00,Administrative Services Managers,0.5
+1139,Functional managers and directors n.e.c.,11-1021.00,General and Operations Managers,0.25
+1139,Functional managers and directors n.e.c.,11-9199.02,Compliance Managers,0.25
+1140,"Directors in logistics, warehousing and transport",11-3071.00,"Transportation, Storage, and Distribution Managers",0.5
+1140,"Directors in logistics, warehousing and transport",11-3071.04,Supply Chain Managers,0.5
+1150,Managers and directors in retail and wholesale,11-1021.00,General and Operations Managers,0.5
+1150,Managers and directors in retail and wholesale,11-2022.00,Sales Managers,0.25
+1150,Managers and directors in retail and wholesale,41-1011.00,First-Line Supervisors of Retail Sales Workers,0.25
+1162,Senior police officers,33-1012.00,First-Line Supervisors of Police and Detectives,1.0
+1163,"Senior officers in fire, ambulance, prison and related services",33-1011.00,First-Line Supervisors of Correctional Officers,0.5
+1163,"Senior officers in fire, ambulance, prison and related services",33-1021.00,First-Line Supervisors of Firefighting and Prevention Workers,0.25
+1163,"Senior officers in fire, ambulance, prison and related services",11-9161.00,Emergency Management Directors,0.25
+1171,Health services and public health managers and directors,11-9111.00,Medical and Health Services Managers,1.0
+1172,Social services managers and directors,11-9151.00,Social and Community Service Managers,1.0
+1211,Managers and proprietors in agriculture and horticulture,11-9013.00,"Farmers, Ranchers, and Other Agricultural Managers",1.0
+1212,"Managers and proprietors in forestry, fishing and related services",11-9013.00,"Farmers, Ranchers, and Other Agricultural Managers",0.5
+1212,"Managers and proprietors in forestry, fishing and related services",45-1011.00,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",0.5
+1221,Hotel and accommodation managers and proprietors,11-9081.00,Lodging Managers,1.0
+1222,Restaurant and catering establishment managers and proprietors,11-9051.00,Food Service Managers,1.0
+1223,Publicans and managers of licensed premises,11-9051.00,Food Service Managers,1.0
+1224,Leisure and sports managers and proprietors,11-9072.00,"Entertainment and Recreation Managers, Except Gambling",0.5
+1224,Leisure and sports managers and proprietors,11-9179.02,Spa Managers,0.5
+1225,Travel agency managers and proprietors,41-3041.00,Travel Agents,0.5
+1225,Travel agency managers and proprietors,11-1021.00,General and Operations Managers,0.5
+1231,Health care practice managers,11-9111.00,Medical and Health Services Managers,1.0
+1232,"Residential, day and domiciliary care managers and proprietors",11-9111.00,Medical and Health Services Managers,0.5
+1232,"Residential, day and domiciliary care managers and proprietors",11-9151.00,Social and Community Service Managers,0.5
+1233,Early education and childcare services proprietors,11-9031.00,"Education and Childcare Administrators, Preschool and Daycare",1.0
+1241,Managers in transport and distribution,11-3071.00,"Transportation, Storage, and Distribution Managers",0.5
+1241,Managers in transport and distribution,11-3071.04,Supply Chain Managers,0.5
+1242,Managers in storage and warehousing,11-3071.00,"Transportation, Storage, and Distribution Managers",1.0
+1243,Managers in logistics,11-3071.04,Supply Chain Managers,0.5
+1243,Managers in logistics,11-3071.00,"Transportation, Storage, and Distribution Managers",0.25
+1243,Managers in logistics,13-1081.02,Logistics Analysts,0.25
+1251,"Property, housing and estate managers",11-9141.00,"Property, Real Estate, and Community Association Managers",1.0
+1252,Garage managers and proprietors,49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",0.5
+1252,Garage managers and proprietors,11-1021.00,General and Operations Managers,0.5
+1253,Hairdressing and beauty salon managers and proprietors,11-9179.02,Spa Managers,0.5
+1253,Hairdressing and beauty salon managers and proprietors,39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",0.5
+1254,Waste disposal and environmental services managers,53-1042.01,Recycling Coordinators,0.5
+1254,Waste disposal and environmental services managers,11-9199.11,Brownfield Redevelopment Specialists and Site Managers,0.25
+1254,Waste disposal and environmental services managers,11-1021.00,General and Operations Managers,0.25
+1255,Managers and directors in the creative industries,27-1011.00,Art Directors,0.5
+1255,Managers and directors in the creative industries,11-2011.00,Advertising and Promotions Managers,0.25
+1255,Managers and directors in the creative industries,27-2012.00,Producers and Directors,0.25
+1256,Betting shop and gambling establishment managers,11-9071.00,Gambling Managers,0.5
+1256,Betting shop and gambling establishment managers,39-1013.00,First-Line Supervisors of Gambling Services Workers,0.5
+1257,Hire services managers and proprietors,11-1021.00,General and Operations Managers,0.5
+1257,Hire services managers and proprietors,41-1011.00,First-Line Supervisors of Retail Sales Workers,0.5
+1258,Directors in consultancy services,13-1111.00,Management Analysts,0.5
+1258,Directors in consultancy services,11-1021.00,General and Operations Managers,0.5
+1259,Managers and proprietors in other services n.e.c.,11-1021.00,General and Operations Managers,0.5
+1259,Managers and proprietors in other services n.e.c.,11-3012.00,Administrative Services Managers,0.25
+1259,Managers and proprietors in other services n.e.c.,39-1022.00,First-Line Supervisors of Personal Service Workers,0.25
+2111,Chemical scientists,19-2031.00,Chemists,0.5
+2111,Chemical scientists,19-2032.00,Materials Scientists,0.5
+2112,Biological scientists,19-1029.04,Biologists,0.5
+2112,Biological scientists,19-1022.00,Microbiologists,0.1667
+2112,Biological scientists,19-1023.00,Zoologists and Wildlife Biologists,0.1667
+2112,Biological scientists,19-1013.00,Soil and Plant Scientists,0.1667
+2113,Biochemists and biomedical scientists,19-1021.00,Biochemists and Biophysicists,0.5
+2113,Biochemists and biomedical scientists,19-1029.03,Geneticists,0.25
+2113,Biochemists and biomedical scientists,19-1042.00,"Medical Scientists, Except Epidemiologists",0.25
+2114,Physical scientists,19-2012.00,Physicists,0.5
+2114,Physical scientists,19-2042.00,"Geoscientists, Except Hydrologists and Geographers",0.125
+2114,Physical scientists,19-2021.00,Atmospheric and Space Scientists,0.125
+2114,Physical scientists,19-2043.00,Hydrologists,0.125
+2114,Physical scientists,19-2011.00,Astronomers,0.125
+2115,Social and humanities scientists,19-3041.00,Sociologists,0.5
+2115,Social and humanities scientists,19-3094.00,Political Scientists,0.125
+2115,Social and humanities scientists,19-3093.00,Historians,0.125
+2115,Social and humanities scientists,19-3091.00,Anthropologists and Archeologists,0.125
+2115,Social and humanities scientists,19-3092.00,Geographers,0.125
+2119,Natural and social science professionals n.e.c.,15-2031.00,Operations Research Analysts,0.5
+2119,Natural and social science professionals n.e.c.,15-2041.00,Statisticians,0.25
+2119,Natural and social science professionals n.e.c.,19-4061.00,Social Science Research Assistants,0.25
+2121,Civil engineers,17-2051.00,Civil Engineers,0.5
+2121,Civil engineers,17-2051.01,Transportation Engineers,0.25
+2121,Civil engineers,17-2051.02,Water/Wastewater Engineers,0.25
+2122,Mechanical engineers,17-2141.00,Mechanical Engineers,0.5
+2122,Mechanical engineers,17-2141.02,Automotive Engineers,0.25
+2122,Mechanical engineers,17-2121.00,Marine Engineers and Naval Architects,0.25
+2123,Electrical engineers,17-2071.00,Electrical Engineers,1.0
+2124,Electronics engineers,17-2072.00,"Electronics Engineers, Except Computer",0.5
+2124,Electronics engineers,17-2061.00,Computer Hardware Engineers,0.5
+2125,Production and process engineers,17-2112.03,Manufacturing Engineers,0.5
+2125,Production and process engineers,17-2041.00,Chemical Engineers,0.25
+2125,Production and process engineers,17-2112.00,Industrial Engineers,0.25
+2126,Aerospace engineers,17-2011.00,Aerospace Engineers,1.0
+2127,Engineering project managers and project engineers,13-1082.00,Project Management Specialists,0.5
+2127,Engineering project managers and project engineers,11-9041.00,Architectural and Engineering Managers,0.5
+2129,Engineering professionals n.e.c.,17-2199.05,Mechatronics Engineers,0.5
+2129,Engineering professionals n.e.c.,17-2199.08,Robotics Engineers,0.125
+2129,Engineering professionals n.e.c.,17-2131.00,Materials Engineers,0.125
+2129,Engineering professionals n.e.c.,17-2161.00,Nuclear Engineers,0.125
+2129,Engineering professionals n.e.c.,17-2031.00,Bioengineers and Biomedical Engineers,0.125
+2131,IT project managers,15-1299.09,Information Technology Project Managers,1.0
+2132,IT managers,11-3021.00,Computer and Information Systems Managers,1.0
+2133,"IT business analysts, architects and systems designers",15-1211.00,Computer Systems Analysts,0.5
+2133,"IT business analysts, architects and systems designers",15-1299.08,Computer Systems Engineers/Architects,0.1667
+2133,"IT business analysts, architects and systems designers",15-1243.00,Database Architects,0.1667
+2133,"IT business analysts, architects and systems designers",15-1241.00,Computer Network Architects,0.1667
+2134,Programmers and software development professionals,15-1252.00,Software Developers,0.5
+2134,Programmers and software development professionals,15-1251.00,Computer Programmers,0.5
+2135,Cyber security professionals,15-1212.00,Information Security Analysts,0.5
+2135,Cyber security professionals,15-1299.05,Information Security Engineers,0.25
+2135,Cyber security professionals,15-1299.04,Penetration Testers,0.25
+2136,IT quality and testing professionals,15-1253.00,Software Quality Assurance Analysts and Testers,1.0
+2137,IT network professionals,15-1241.00,Computer Network Architects,0.5
+2137,IT network professionals,15-1244.00,Network and Computer Systems Administrators,0.25
+2137,IT network professionals,15-1231.00,Computer Network Support Specialists,0.25
+2139,Information technology professionals n.e.c.,15-1211.00,Computer Systems Analysts,0.5
+2139,Information technology professionals n.e.c.,15-1299.08,Computer Systems Engineers/Architects,0.25
+2139,Information technology professionals n.e.c.,15-1299.01,Web Administrators,0.25
+2141,Web design professionals,15-1255.00,Web and Digital Interface Designers,0.5
+2141,Web design professionals,15-1254.00,Web Developers,0.5
+2142,Graphic and multimedia designers,27-1024.00,Graphic Designers,0.5
+2142,Graphic and multimedia designers,27-1014.00,Special Effects Artists and Animators,0.5
+2151,Conservation professionals,19-1031.00,Conservation Scientists,0.5
+2151,Conservation professionals,19-1031.03,Park Naturalists,0.1667
+2151,Conservation professionals,19-2041.00,"Environmental Scientists and Specialists, Including Health",0.1667
+2151,Conservation professionals,19-2041.02,Environmental Restoration Planners,0.1667
+2152,Environment professionals,19-2041.00,"Environmental Scientists and Specialists, Including Health",0.5
+2152,Environment professionals,17-2081.00,Environmental Engineers,0.25
+2152,Environment professionals,19-2041.02,Environmental Restoration Planners,0.25
+2161,Research and development (r&d) managers,11-9121.00,Natural Sciences Managers,0.5
+2161,Research and development (r&d) managers,11-9121.01,Clinical Research Coordinators,0.5
+2162,"Other researchers, unspecified discipline",19-4061.00,Social Science Research Assistants,0.5
+2162,"Other researchers, unspecified discipline",19-3022.00,Survey Researchers,0.25
+2162,"Other researchers, unspecified discipline",19-1042.00,"Medical Scientists, Except Epidemiologists",0.25
+2211,Generalist medical practitioners,29-1215.00,Family Medicine Physicians,0.5
+2211,Generalist medical practitioners,29-1216.00,General Internal Medicine Physicians,0.5
+2212,Specialist medical practitioners,29-1217.00,Neurologists,0.5
+2212,Specialist medical practitioners,29-1213.00,Dermatologists,0.0833
+2212,Specialist medical practitioners,29-1224.00,Radiologists,0.0833
+2212,Specialist medical practitioners,29-1212.00,Cardiologists,0.0833
+2212,Specialist medical practitioners,29-1223.00,Psychiatrists,0.0833
+2212,Specialist medical practitioners,29-1218.00,Obstetricians and Gynecologists,0.0833
+2212,Specialist medical practitioners,29-1229.03,Urologists,0.0833
+2221,Physiotherapists,29-1123.00,Physical Therapists,1.0
+2222,Occupational therapists,29-1122.00,Occupational Therapists,1.0
+2223,Speech and language therapists,29-1127.00,Speech-Language Pathologists,1.0
+2224,Psychotherapists and cognitive behaviour therapists,21-1013.00,Marriage and Family Therapists,0.5
+2224,Psychotherapists and cognitive behaviour therapists,19-3033.00,Clinical and Counseling Psychologists,0.25
+2224,Psychotherapists and cognitive behaviour therapists,21-1014.00,Mental Health Counselors,0.25
+2225,Clinical psychologists,19-3033.00,Clinical and Counseling Psychologists,1.0
+2226,Other psychologists,19-3034.00,School Psychologists,0.5
+2226,Other psychologists,19-3032.00,Industrial-Organizational Psychologists,0.5
+2229,Therapy professionals n.e.c.,29-1291.00,Acupuncturists,0.5
+2229,Therapy professionals n.e.c.,29-1011.00,Chiropractors,0.1667
+2229,Therapy professionals n.e.c.,29-1129.01,Art Therapists,0.1667
+2229,Therapy professionals n.e.c.,29-1129.02,Music Therapists,0.1667
+2231,Midwifery nurses,29-1161.00,Nurse Midwives,1.0
+2232,Registered community nurses,29-1141.00,Registered Nurses,1.0
+2233,Registered specialist nurses,29-1141.04,Clinical Nurse Specialists,0.5
+2233,Registered specialist nurses,29-1141.00,Registered Nurses,0.5
+2234,Registered nurse practitioners,29-1171.00,Nurse Practitioners,1.0
+2235,Registered mental health nurses,29-1141.02,Advanced Practice Psychiatric Nurses,0.5
+2235,Registered mental health nurses,29-1141.00,Registered Nurses,0.5
+2236,Registered children's nurses,29-1141.00,Registered Nurses,1.0
+2237,Other registered nursing professionals,29-1141.00,Registered Nurses,1.0
+2240,Veterinarians,29-1131.00,Veterinarians,1.0
+2251,Pharmacists,29-1051.00,Pharmacists,1.0
+2252,Optometrists,29-1041.00,Optometrists,1.0
+2253,Dental practitioners,29-1021.00,"Dentists, General",1.0
+2254,Medical radiographers,29-2034.00,Radiologic Technologists and Technicians,0.5
+2254,Medical radiographers,29-2032.00,Diagnostic Medical Sonographers,0.1667
+2254,Medical radiographers,29-2035.00,Magnetic Resonance Imaging Technologists,0.1667
+2254,Medical radiographers,29-2033.00,Nuclear Medicine Technologists,0.1667
+2255,Paramedics,29-2043.00,Paramedics,1.0
+2256,Podiatrists,29-1081.00,Podiatrists,1.0
+2259,Other health professionals n.e.c.,29-1126.00,Respiratory Therapists,0.5
+2259,Other health professionals n.e.c.,29-1181.00,Audiologists,0.1667
+2259,Other health professionals n.e.c.,29-1031.00,Dietitians and Nutritionists,0.1667
+2259,Other health professionals n.e.c.,29-2091.00,Orthotists and Prosthetists,0.1667
+2311,Higher education teaching professionals,25-1032.00,"Engineering Teachers, Postsecondary",0.5
+2311,Higher education teaching professionals,25-1011.00,"Business Teachers, Postsecondary",0.0714
+2311,Higher education teaching professionals,25-1021.00,"Computer Science Teachers, Postsecondary",0.0714
+2311,Higher education teaching professionals,25-1072.00,"Nursing Instructors and Teachers, Postsecondary",0.0714
+2311,Higher education teaching professionals,25-1081.00,"Education Teachers, Postsecondary",0.0714
+2311,Higher education teaching professionals,25-1122.00,"Communications Teachers, Postsecondary",0.0714
+2311,Higher education teaching professionals,25-1126.00,"Philosophy and Religion Teachers, Postsecondary",0.0714
+2311,Higher education teaching professionals,25-1066.00,"Psychology Teachers, Postsecondary",0.0714
+2312,Further education teaching professionals,25-1194.00,"Career/Technical Education Teachers, Postsecondary",0.5
+2312,Further education teaching professionals,25-1121.00,"Art, Drama, and Music Teachers, Postsecondary",0.25
+2312,Further education teaching professionals,25-3011.00,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",0.25
+2313,Secondary education teaching professionals,25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",0.5
+2313,Secondary education teaching professionals,25-2032.00,"Career/Technical Education Teachers, Secondary School",0.5
+2314,Primary education teaching professionals,25-2021.00,"Elementary School Teachers, Except Special Education",0.5
+2314,Primary education teaching professionals,25-2022.00,"Middle School Teachers, Except Special and Career/Technical Education",0.5
+2315,Nursery education teaching professionals,25-2011.00,"Preschool Teachers, Except Special Education",0.5
+2315,Nursery education teaching professionals,25-2012.00,"Kindergarten Teachers, Except Special Education",0.5
+2316,Special and additional needs education teaching professionals,25-2058.00,"Special Education Teachers, Secondary School",0.5
+2316,Special and additional needs education teaching professionals,25-2055.00,"Special Education Teachers, Kindergarten",0.1667
+2316,Special and additional needs education teaching professionals,25-2056.00,"Special Education Teachers, Elementary School",0.1667
+2316,Special and additional needs education teaching professionals,25-2057.00,"Special Education Teachers, Middle School",0.1667
+2317,Teachers of english as a foreign language,25-3011.00,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",1.0
+2319,Teaching professionals n.e.c.,25-3041.00,Tutors,0.5
+2319,Teaching professionals n.e.c.,25-3021.00,Self-Enrichment Teachers,0.5
+2321,Head teachers and principals,11-9032.00,"Education Administrators, Kindergarten through Secondary",1.0
+2322,Education managers,11-9033.00,"Education Administrators, Postsecondary",0.5
+2322,Education managers,11-9032.00,"Education Administrators, Kindergarten through Secondary",0.5
+2323,Education advisers and school inspectors,25-9031.00,Instructional Coordinators,1.0
+2324,Early education and childcare services managers,11-9031.00,"Education and Childcare Administrators, Preschool and Daycare",1.0
+2329,Other educational professionals n.e.c,25-9031.00,Instructional Coordinators,0.5
+2329,Other educational professionals n.e.c,11-9033.00,"Education Administrators, Postsecondary",0.5
+2411,Barristers and judges,23-1011.00,Lawyers,0.5
+2411,Barristers and judges,23-1023.00,"Judges, Magistrate Judges, and Magistrates",0.25
+2411,Barristers and judges,23-1021.00,"Administrative Law Judges, Adjudicators, and Hearing Officers",0.25
+2412,Solicitors and lawyers,23-1011.00,Lawyers,1.0
+2419,Legal professionals n.e.c.,23-1022.00,"Arbitrators, Mediators, and Conciliators",0.5
+2419,Legal professionals n.e.c.,43-4031.00,"Court, Municipal, and License Clerks",0.5
+2421,Chartered and certified accountants,13-2011.00,Accountants and Auditors,1.0
+2422,Finance and investment analysts and advisers,13-2051.00,Financial and Investment Analysts,0.5
+2422,Finance and investment analysts and advisers,13-2054.00,Financial Risk Specialists,0.25
+2422,Finance and investment analysts and advisers,13-2052.00,Personal Financial Advisors,0.25
+2423,Taxation experts,13-2082.00,Tax Preparers,0.5
+2423,Taxation experts,13-2011.00,Accountants and Auditors,0.25
+2423,Taxation experts,13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",0.25
+2431,Management consultants and business analysts,13-1111.00,Management Analysts,0.5
+2431,Management consultants and business analysts,15-2051.01,Business Intelligence Analysts,0.5
+2432,Marketing and commercial managers,11-2021.00,Marketing Managers,0.5
+2432,Marketing and commercial managers,11-2022.00,Sales Managers,0.5
+2433,"Actuaries, economists and statisticians",15-2041.00,Statisticians,0.5
+2433,"Actuaries, economists and statisticians",19-3011.00,Economists,0.25
+2433,"Actuaries, economists and statisticians",15-2041.01,Biostatisticians,0.25
+2434,Business and related research professionals,13-1161.00,Market Research Analysts and Marketing Specialists,0.5
+2434,Business and related research professionals,33-3021.06,Intelligence Analysts,0.5
+2435,Professional/chartered company secretaries,43-6011.00,Executive Secretaries and Executive Administrative Assistants,0.5
+2435,Professional/chartered company secretaries,13-1041.00,Compliance Officers,0.25
+2435,Professional/chartered company secretaries,11-3012.00,Administrative Services Managers,0.25
+2439,"Business, research and administrative professionals n.e.c.",13-1111.00,Management Analysts,0.5
+2439,"Business, research and administrative professionals n.e.c.",13-1082.00,Project Management Specialists,0.25
+2439,"Business, research and administrative professionals n.e.c.",13-1199.04,Business Continuity Planners,0.25
+2440,Business and financial project management professionals,13-1082.00,Project Management Specialists,1.0
+2451,Architects,17-1011.00,"Architects, Except Landscape and Naval",0.5
+2451,Architects,17-1012.00,Landscape Architects,0.5
+2452,"Chartered architectural technologists, planning officers and consultants",19-3051.00,Urban and Regional Planners,0.5
+2452,"Chartered architectural technologists, planning officers and consultants",17-1011.00,"Architects, Except Landscape and Naval",0.25
+2452,"Chartered architectural technologists, planning officers and consultants",17-3011.00,Architectural and Civil Drafters,0.25
+2453,Quantity surveyors,13-1051.00,Cost Estimators,1.0
+2454,Chartered surveyors,17-1022.00,Surveyors,0.5
+2454,Chartered surveyors,13-2023.00,Appraisers and Assessors of Real Estate,0.25
+2454,Chartered surveyors,11-9141.00,"Property, Real Estate, and Community Association Managers",0.25
+2455,Construction project managers and related professionals,11-9021.00,Construction Managers,0.5
+2455,Construction project managers and related professionals,13-1082.00,Project Management Specialists,0.5
+2461,Social workers,21-1021.00,"Child, Family, and School Social Workers",0.5
+2461,Social workers,21-1022.00,Healthcare Social Workers,0.25
+2461,Social workers,21-1023.00,Mental Health and Substance Abuse Social Workers,0.25
+2462,Probation officers,21-1092.00,Probation Officers and Correctional Treatment Specialists,1.0
+2463,Clergy,21-2011.00,Clergy,0.5
+2463,Clergy,21-2021.00,"Directors, Religious Activities and Education",0.5
+2464,Youth work professionals,21-1021.00,"Child, Family, and School Social Workers",0.5
+2464,Youth work professionals,21-1093.00,Social and Human Service Assistants,0.25
+2464,Youth work professionals,21-1092.00,Probation Officers and Correctional Treatment Specialists,0.25
+2469,Welfare professionals n.e.c.,21-1021.00,"Child, Family, and School Social Workers",0.5
+2469,Welfare professionals n.e.c.,21-1015.00,Rehabilitation Counselors,0.25
+2469,Welfare professionals n.e.c.,21-1093.00,Social and Human Service Assistants,0.25
+2471,Librarians,25-4022.00,Librarians and Media Collections Specialists,1.0
+2472,"Archivists, conservators and curators",25-4012.00,Curators,0.5
+2472,"Archivists, conservators and curators",25-4011.00,Archivists,0.25
+2472,"Archivists, conservators and curators",25-4013.00,Museum Technicians and Conservators,0.25
+2481,Quality control and planning engineers,17-2112.00,Industrial Engineers,0.5
+2481,Quality control and planning engineers,17-2112.03,Manufacturing Engineers,0.1667
+2481,Quality control and planning engineers,17-2112.02,Validation Engineers,0.1667
+2481,Quality control and planning engineers,11-3051.01,Quality Control Systems Managers,0.1667
+2482,Quality assurance and regulatory professionals,13-1041.07,Regulatory Affairs Specialists,0.5
+2482,Quality assurance and regulatory professionals,19-4099.01,Quality Control Analysts,0.25
+2482,Quality assurance and regulatory professionals,11-9199.01,Regulatory Affairs Managers,0.25
+2483,Environmental health professionals,19-5011.00,Occupational Health and Safety Specialists,0.5
+2483,Environmental health professionals,19-2041.00,"Environmental Scientists and Specialists, Including Health",0.1667
+2483,Environmental health professionals,45-2011.00,Agricultural Inspectors,0.1667
+2483,Environmental health professionals,13-1041.01,Environmental Compliance Inspectors,0.1667
+2491,"Newspaper, periodical and broadcast editors",27-3041.00,Editors,1.0
+2492,Newspaper and periodical broadcast journalists and reporters,27-3023.00,"News Analysts, Reporters, and Journalists",1.0
+2493,Public relations professionals,27-3031.00,Public Relations Specialists,1.0
+2494,Advertising accounts managers and creative directors,11-2011.00,Advertising and Promotions Managers,0.5
+2494,Advertising accounts managers and creative directors,41-3011.00,Advertising Sales Agents,0.25
+2494,Advertising accounts managers and creative directors,27-3043.05,"Poets, Lyricists and Creative Writers",0.25
+3111,Laboratory technicians,19-4031.00,Chemical Technicians,0.5
+3111,Laboratory technicians,29-2012.00,Medical and Clinical Laboratory Technicians,0.25
+3111,Laboratory technicians,29-2011.00,Medical and Clinical Laboratory Technologists,0.25
+3112,Electrical and electronics technicians,17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,0.5
+3112,Electrical and electronics technicians,17-3024.00,Electro-Mechanical and Mechatronics Technologists and Technicians,0.5
+3113,Engineering technicians,17-3027.00,Mechanical Engineering Technologists and Technicians,0.5
+3113,Engineering technicians,17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,0.25
+3113,Engineering technicians,17-3024.00,Electro-Mechanical and Mechatronics Technologists and Technicians,0.25
+3114,Building and civil engineering technicians,17-3022.00,Civil Engineering Technologists and Technicians,0.5
+3114,Building and civil engineering technicians,17-3031.00,Surveying and Mapping Technicians,0.5
+3115,Quality assurance technicians,19-4099.01,Quality Control Analysts,0.5
+3115,Quality assurance technicians,17-3029.01,Non-Destructive Testing Specialists,0.5
+3116,"Planning, process and production technicians",17-3026.00,Industrial Engineering Technologists and Technicians,0.5
+3116,"Planning, process and production technicians",43-5061.00,"Production, Planning, and Expediting Clerks",0.5
+3119,"Science, engineering and production technicians n.e.c.",19-4092.00,Forensic Science Technicians,0.5
+3119,"Science, engineering and production technicians n.e.c.",19-4031.00,Chemical Technicians,0.125
+3119,"Science, engineering and production technicians n.e.c.",17-3025.00,Environmental Engineering Technologists and Technicians,0.125
+3119,"Science, engineering and production technicians n.e.c.",17-3028.00,Calibration Technologists and Technicians,0.125
+3119,"Science, engineering and production technicians n.e.c.",19-4051.00,Nuclear Technicians,0.125
+3120,"CAD, drawing and architectural technicians",17-3011.00,Architectural and Civil Drafters,0.5
+3120,"CAD, drawing and architectural technicians",17-3012.00,Electrical and Electronics Drafters,0.25
+3120,"CAD, drawing and architectural technicians",17-3013.00,Mechanical Drafters,0.25
+3131,IT operations technicians,15-1244.00,Network and Computer Systems Administrators,0.5
+3131,IT operations technicians,15-1231.00,Computer Network Support Specialists,0.5
+3132,IT user support technicians,15-1232.00,Computer User Support Specialists,0.5
+3132,IT user support technicians,15-1231.00,Computer Network Support Specialists,0.5
+3133,Database administrators and web content technicians,15-1242.00,Database Administrators,0.5
+3133,Database administrators and web content technicians,15-1254.00,Web Developers,0.25
+3133,Database administrators and web content technicians,15-1299.01,Web Administrators,0.25
+3211,Dispensing opticians,29-2081.00,"Opticians, Dispensing",1.0
+3212,Pharmaceutical technicians,29-2052.00,Pharmacy Technicians,1.0
+3213,Medical and dental technicians,51-9081.00,Dental Laboratory Technicians,0.5
+3213,Medical and dental technicians,51-9082.00,Medical Appliance Technicians,0.5
+3214,Complementary health associate professionals,31-9011.00,Massage Therapists,0.5
+3214,Complementary health associate professionals,29-1291.00,Acupuncturists,0.25
+3214,Complementary health associate professionals,29-1299.01,Naturopathic Physicians,0.25
+3219,Health associate professionals n.e.c.,29-2051.00,Dietetic Technicians,0.5
+3219,Health associate professionals n.e.c.,21-1094.00,Community Health Workers,0.5
+3221,Youth and community workers,21-1093.00,Social and Human Service Assistants,0.5
+3221,Youth and community workers,21-1094.00,Community Health Workers,0.5
+3222,Child and early years officers,21-1093.00,Social and Human Service Assistants,0.5
+3222,Child and early years officers,21-1021.00,"Child, Family, and School Social Workers",0.5
+3223,Housing officers,21-1093.00,Social and Human Service Assistants,0.5
+3223,Housing officers,11-9141.00,"Property, Real Estate, and Community Association Managers",0.5
+3224,Counsellors,21-1014.00,Mental Health Counselors,0.5
+3224,Counsellors,21-1011.00,Substance Abuse and Behavioral Disorder Counselors,0.25
+3224,Counsellors,21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",0.25
+3229,Welfare and housing associate professionals n.e.c.,21-1093.00,Social and Human Service Assistants,0.5
+3229,Welfare and housing associate professionals n.e.c.,21-1015.00,Rehabilitation Counselors,0.5
+3231,Higher level teaching assistants,25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",0.5
+3231,Higher level teaching assistants,25-9043.00,"Teaching Assistants, Special Education",0.5
+3232,Early education and childcare practitioners,39-9011.00,Childcare Workers,0.5
+3232,Early education and childcare practitioners,25-2011.00,"Preschool Teachers, Except Special Education",0.5
+3240,Veterinary nurses,29-2056.00,Veterinary Technologists and Technicians,1.0
+3312,Police officers (sergeant and below),33-3051.00,Police and Sheriff's Patrol Officers,1.0
+3313,Fire service officers (watch manager and below),33-2011.00,Firefighters,1.0
+3314,Prison service officers (below principal officer),33-3012.00,Correctional Officers and Jailers,1.0
+3319,Protective service associate professionals n.e.c.,33-3051.04,Customs and Border Protection Officers,0.5
+3319,Protective service associate professionals n.e.c.,33-9021.00,Private Detectives and Investigators,0.5
+3411,Artists,27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",0.5
+3411,Artists,27-1012.00,Craft Artists,0.5
+3412,"Authors, writers and translators",27-3043.00,Writers and Authors,0.5
+3412,"Authors, writers and translators",27-3091.00,Interpreters and Translators,0.1667
+3412,"Authors, writers and translators",27-3042.00,Technical Writers,0.1667
+3412,"Authors, writers and translators",27-3043.05,"Poets, Lyricists and Creative Writers",0.1667
+3413,"Actors, entertainers and presenters",27-2011.00,Actors,0.5
+3413,"Actors, entertainers and presenters",27-3011.00,Broadcast Announcers and Radio Disc Jockeys,0.5
+3414,Dancers and choreographers,27-2031.00,Dancers,0.5
+3414,Dancers and choreographers,27-2032.00,Choreographers,0.5
+3415,Musicians,27-2042.00,Musicians and Singers,0.5
+3415,Musicians,27-2041.00,Music Directors and Composers,0.5
+3416,"Arts officers, producers and directors",27-2012.00,Producers and Directors,0.5
+3416,"Arts officers, producers and directors",27-1011.00,Art Directors,0.25
+3416,"Arts officers, producers and directors",27-2012.04,Talent Directors,0.25
+3417,"Photographers, audio-visual and broadcasting equipment operators",27-4021.00,Photographers,0.5
+3417,"Photographers, audio-visual and broadcasting equipment operators",27-4012.00,Broadcast Technicians,0.1667
+3417,"Photographers, audio-visual and broadcasting equipment operators",27-4031.00,"Camera Operators, Television, Video, and Film",0.1667
+3417,"Photographers, audio-visual and broadcasting equipment operators",27-4011.00,Audio and Video Technicians,0.1667
+3421,Interior designers,27-1025.00,Interior Designers,1.0
+3422,"Clothing, fashion and accessories designers",27-1022.00,Fashion Designers,1.0
+3429,Design occupations n.e.c.,27-1021.00,Commercial and Industrial Designers,0.5
+3429,Design occupations n.e.c.,27-1027.00,Set and Exhibit Designers,0.5
+3431,Sports players,27-2021.00,Athletes and Sports Competitors,1.0
+3432,"Sports coaches, instructors and officials",27-2022.00,Coaches and Scouts,0.5
+3432,"Sports coaches, instructors and officials",27-2023.00,"Umpires, Referees, and Other Sports Officials",0.5
+3433,Fitness and wellbeing instructors,39-9031.00,Exercise Trainers and Group Fitness Instructors,1.0
+3511,Aircraft pilots and air traffic controllers,53-2011.00,"Airline Pilots, Copilots, and Flight Engineers",0.5
+3511,Aircraft pilots and air traffic controllers,53-2021.00,Air Traffic Controllers,0.25
+3511,Aircraft pilots and air traffic controllers,53-2012.00,Commercial Pilots,0.25
+3512,Ship and hovercraft officers,53-5021.00,"Captains, Mates, and Pilots of Water Vessels",0.5
+3512,Ship and hovercraft officers,53-5031.00,Ship Engineers,0.5
+3520,Legal associate professionals,23-2011.00,Paralegals and Legal Assistants,1.0
+3531,Brokers,41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",0.5
+3531,Brokers,13-1041.08,Customs Brokers,0.25
+3531,Brokers,41-9021.00,Real Estate Brokers,0.25
+3532,Insurance underwriters,13-2053.00,Insurance Underwriters,1.0
+3533,Financial and accounting technicians,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",1.0
+3534,Financial accounts managers,11-3031.00,Financial Managers,1.0
+3541,"Estimators, valuers and assessors",13-2023.00,Appraisers and Assessors of Real Estate,0.5
+3541,"Estimators, valuers and assessors",13-1051.00,Cost Estimators,0.125
+3541,"Estimators, valuers and assessors",13-1031.00,"Claims Adjusters, Examiners, and Investigators",0.125
+3541,"Estimators, valuers and assessors",13-1032.00,"Insurance Appraisers, Auto Damage",0.125
+3541,"Estimators, valuers and assessors",13-2022.00,Appraisers of Personal and Business Property,0.125
+3542,Importers and exporters,43-5011.01,Freight Forwarders,0.5
+3542,Importers and exporters,43-5011.00,Cargo and Freight Agents,0.5
+3543,Project support officers,13-1082.00,Project Management Specialists,1.0
+3544,Data analysts,15-2051.00,Data Scientists,0.5
+3544,Data analysts,15-2051.01,Business Intelligence Analysts,0.25
+3544,Data analysts,15-2051.02,Clinical Data Managers,0.25
+3549,Business associate professionals n.e.c.,13-1081.02,Logistics Analysts,0.5
+3549,Business associate professionals n.e.c.,13-1199.04,Business Continuity Planners,0.25
+3549,Business associate professionals n.e.c.,13-1111.00,Management Analysts,0.25
+3551,Buyers and procurement officers,13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",0.5
+3551,Buyers and procurement officers,13-1022.00,"Wholesale and Retail Buyers, Except Farm Products",0.5
+3552,Business sales executives,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",0.5
+3552,Business sales executives,41-4011.00,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",0.25
+3552,Business sales executives,41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",0.25
+3553,Merchandisers,27-1026.00,Merchandise Displayers and Window Trimmers,0.5
+3553,Merchandisers,13-1022.00,"Wholesale and Retail Buyers, Except Farm Products",0.5
+3554,Advertising and marketing associate professionals,13-1161.00,Market Research Analysts and Marketing Specialists,0.5
+3554,Advertising and marketing associate professionals,13-1161.01,Search Marketing Strategists,0.5
+3555,Estate agents and auctioneers,41-9022.00,Real Estate Sales Agents,0.5
+3555,Estate agents and auctioneers,41-9021.00,Real Estate Brokers,0.5
+3556,Sales accounts and business development managers,11-2022.00,Sales Managers,1.0
+3557,Events managers and organisers,13-1121.00,"Meeting, Convention, and Event Planners",1.0
+3560,Public services associate professionals,13-1041.00,Compliance Officers,0.5
+3560,Public services associate professionals,43-4061.00,"Eligibility Interviewers, Government Programs",0.25
+3560,Public services associate professionals,13-1111.00,Management Analysts,0.25
+3571,Human resources and industrial relations officers,13-1071.00,Human Resources Specialists,0.5
+3571,Human resources and industrial relations officers,13-1075.00,Labor Relations Specialists,0.5
+3572,Careers advisers and vocational guidance specialists,21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",1.0
+3573,Information technology trainers,13-1151.00,Training and Development Specialists,1.0
+3574,Other vocational and industrial trainers,13-1151.00,Training and Development Specialists,1.0
+3581,Inspectors of standards and regulations,13-1041.01,Environmental Compliance Inspectors,0.5
+3581,Inspectors of standards and regulations,47-4011.00,Construction and Building Inspectors,0.1
+3581,Inspectors of standards and regulations,45-2011.00,Agricultural Inspectors,0.1
+3581,Inspectors of standards and regulations,19-5012.00,Occupational Health and Safety Technicians,0.1
+3581,Inspectors of standards and regulations,53-6051.00,Transportation Inspectors,0.1
+3581,Inspectors of standards and regulations,33-2021.00,Fire Inspectors and Investigators,0.1
+3582,Health and safety managers and officers,19-5011.00,Occupational Health and Safety Specialists,0.5
+3582,Health and safety managers and officers,17-2111.00,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",0.5
+4111,National government administrative occupations,43-9061.00,"Office Clerks, General",0.5
+4111,National government administrative occupations,43-4061.00,"Eligibility Interviewers, Government Programs",0.25
+4111,National government administrative occupations,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",0.25
+4112,Local government administrative occupations,43-9061.00,"Office Clerks, General",0.5
+4112,Local government administrative occupations,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",0.5
+4113,Officers of non-governmental organisations,43-9061.00,"Office Clerks, General",0.5
+4113,Officers of non-governmental organisations,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",0.5
+4121,Credit controllers,43-4041.00,"Credit Authorizers, Checkers, and Clerks",0.5
+4121,Credit controllers,43-3011.00,Bill and Account Collectors,0.5
+4122,"Book-keepers, payroll managers and wages clerks",43-3051.00,Payroll and Timekeeping Clerks,0.5
+4122,"Book-keepers, payroll managers and wages clerks",43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",0.5
+4123,Bank and post office clerks,43-3071.00,Tellers,0.5
+4123,Bank and post office clerks,43-5051.00,Postal Service Clerks,0.25
+4123,Bank and post office clerks,43-4141.00,New Accounts Clerks,0.25
+4124,Finance officers,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",0.5
+4124,Finance officers,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,0.5
+4129,Financial administrative occupations n.e.c.,43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",0.5
+4129,Financial administrative occupations n.e.c.,43-3021.00,Billing and Posting Clerks,0.5
+4131,Records clerks and assistants,43-4071.00,File Clerks,0.5
+4131,Records clerks and assistants,43-9061.00,"Office Clerks, General",0.25
+4131,Records clerks and assistants,29-2072.00,Medical Records Specialists,0.25
+4132,Pensions and insurance clerks and assistants,43-9041.00,Insurance Claims and Policy Processing Clerks,1.0
+4133,Stock control clerks and assistants,43-5071.00,"Shipping, Receiving, and Inventory Clerks",0.5
+4133,Stock control clerks and assistants,53-7065.00,Stockers and Order Fillers,0.25
+4133,Stock control clerks and assistants,43-3061.00,Procurement Clerks,0.25
+4134,Transport and distribution clerks and assistants,43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",0.5
+4134,Transport and distribution clerks and assistants,43-5011.00,Cargo and Freight Agents,0.1667
+4134,Transport and distribution clerks and assistants,43-5011.01,Freight Forwarders,0.1667
+4134,Transport and distribution clerks and assistants,43-5071.00,"Shipping, Receiving, and Inventory Clerks",0.1667
+4135,Library clerks and assistants,43-4121.00,"Library Assistants, Clerical",0.5
+4135,Library clerks and assistants,25-4031.00,Library Technicians,0.5
+4136,Human resources administrative occupations,43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",1.0
+4141,Office managers,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,0.5
+4141,Office managers,11-3012.00,Administrative Services Managers,0.5
+4142,Office supervisors,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,1.0
+4143,Customer service managers,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,1.0
+4151,Sales administrators,43-4151.00,Order Clerks,0.5
+4151,Sales administrators,43-4051.00,Customer Service Representatives,0.5
+4152,Data entry administrators,43-9021.00,Data Entry Keyers,1.0
+4159,Other administrative occupations n.e.c.,43-9061.00,"Office Clerks, General",1.0
+4211,Medical secretaries,43-6013.00,Medical Secretaries and Administrative Assistants,1.0
+4212,Legal secretaries,43-6012.00,Legal Secretaries and Administrative Assistants,1.0
+4213,School secretaries,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",0.5
+4213,School secretaries,43-6013.00,Medical Secretaries and Administrative Assistants,0.5
+4214,Company secretaries and administrators,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",1.0
+4215,Personal assistants and other secretaries,43-6011.00,Executive Secretaries and Executive Administrative Assistants,0.5
+4215,Personal assistants and other secretaries,43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",0.5
+4216,Receptionists,43-4171.00,Receptionists and Information Clerks,1.0
+4217,Typists and related keyboard occupations,43-9022.00,Word Processors and Typists,1.0
+5111,Farmers,11-9013.00,"Farmers, Ranchers, and Other Agricultural Managers",0.5
+5111,Farmers,45-2093.00,"Farmworkers, Farm, Ranch, and Aquacultural Animals",0.25
+5111,Farmers,45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",0.25
+5112,Horticultural trades,45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",0.5
+5112,Horticultural trades,37-3011.00,Landscaping and Groundskeeping Workers,0.5
+5113,Gardeners and landscape gardeners,37-3011.00,Landscaping and Groundskeeping Workers,0.5
+5113,Gardeners and landscape gardeners,37-3013.00,Tree Trimmers and Pruners,0.5
+5114,Groundsmen and greenkeepers,37-3011.00,Landscaping and Groundskeeping Workers,1.0
+5119,Agricultural and fishing trades n.e.c.,45-3031.00,Fishing and Hunting Workers,0.5
+5119,Agricultural and fishing trades n.e.c.,45-4011.00,Forest and Conservation Workers,0.5
+5211,Sheet metal workers,47-2211.00,Sheet Metal Workers,1.0
+5212,"Metal plate workers, smiths, moulders and related occupations",51-2041.00,Structural Metal Fabricators and Fitters,0.5
+5212,"Metal plate workers, smiths, moulders and related occupations",51-4071.00,Foundry Mold and Coremakers,0.5
+5213,Welding trades,51-4121.00,"Welders, Cutters, Solderers, and Brazers",1.0
+5214,Pipe fitters,47-2152.00,"Plumbers, Pipefitters, and Steamfitters",1.0
+5221,Metal machining setters and setter-operators,51-4081.00,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.5
+5221,Metal machining setters and setter-operators,51-9161.00,Computer Numerically Controlled Tool Operators,0.1667
+5221,Metal machining setters and setter-operators,51-4041.00,Machinists,0.1667
+5221,Metal machining setters and setter-operators,51-4034.00,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.1667
+5222,"Tool makers, tool fitters and markers-out",51-4111.00,Tool and Die Makers,1.0
+5223,Metal working production and maintenance fitters,49-9041.00,Industrial Machinery Mechanics,0.5
+5223,Metal working production and maintenance fitters,49-9044.00,Millwrights,0.25
+5223,Metal working production and maintenance fitters,49-3041.00,Farm Equipment Mechanics and Service Technicians,0.25
+5224,Precision instrument makers and repairers,17-3028.00,Calibration Technologists and Technicians,0.5
+5224,Precision instrument makers and repairers,49-9064.00,Watch and Clock Repairers,0.25
+5224,Precision instrument makers and repairers,49-9062.00,Medical Equipment Repairers,0.25
+5225,Air-conditioning and refrigeration installers and repairers,49-9021.00,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",1.0
+5231,"Vehicle technicians, mechanics and electricians",49-3023.00,Automotive Service Technicians and Mechanics,0.5
+5231,"Vehicle technicians, mechanics and electricians",49-3031.00,Bus and Truck Mechanics and Diesel Engine Specialists,0.5
+5232,Vehicle body builders and repairers,49-3021.00,Automotive Body and Related Repairers,1.0
+5233,Vehicle paint technicians,51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",1.0
+5234,Aircraft maintenance and related trades,49-3011.00,Aircraft Mechanics and Service Technicians,1.0
+5235,Boat and ship builders and repairers,51-2041.00,Structural Metal Fabricators and Fitters,0.5
+5235,Boat and ship builders and repairers,47-2031.00,Carpenters,0.25
+5235,Boat and ship builders and repairers,51-2051.00,Fiberglass Laminators and Fabricators,0.25
+5236,Rail and rolling stock builders and repairers,49-3043.00,Rail Car Repairers,1.0
+5241,Electricians and electrical fitters,47-2111.00,Electricians,1.0
+5242,Telecoms and related network installers and repairers,49-2022.00,"Telecommunications Equipment Installers and Repairers, Except Line Installers",0.5
+5242,Telecoms and related network installers and repairers,49-9052.00,Telecommunications Line Installers and Repairers,0.5
+5243,"Tv, video and audio servicers and repairers",49-2097.00,Audiovisual Equipment Installers and Repairers,1.0
+5244,Computer system and equipment installers and servicers,49-2011.00,"Computer, Automated Teller, and Office Machine Repairers",1.0
+5245,Security system installers and repairers,49-2098.00,Security and Fire Alarm Systems Installers,1.0
+5246,Electrical service and maintenance mechanics and repairers,49-2094.00,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",0.5
+5246,Electrical service and maintenance mechanics and repairers,49-9031.00,Home Appliance Repairers,0.25
+5246,Electrical service and maintenance mechanics and repairers,49-2093.00,"Electrical and Electronics Installers and Repairers, Transportation Equipment",0.25
+5249,Electrical and electronic trades n.e.c.,49-9051.00,Electrical Power-Line Installers and Repairers,0.5
+5249,Electrical and electronic trades n.e.c.,49-2093.00,"Electrical and Electronics Installers and Repairers, Transportation Equipment",0.5
+5250,"Skilled metal, electrical and electronic trades supervisors",49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",0.5
+5250,"Skilled metal, electrical and electronic trades supervisors",51-1011.00,First-Line Supervisors of Production and Operating Workers,0.5
+5311,Steel erectors,47-2221.00,Structural Iron and Steel Workers,1.0
+5312,Stonemasons and related trades,47-2022.00,Stonemasons,1.0
+5313,Bricklayers,47-2021.00,Brickmasons and Blockmasons,1.0
+5314,"Roofers, roof tilers and slaters",47-2181.00,Roofers,1.0
+5315,Plumbers and heating and ventilating installers and repairers,47-2152.00,"Plumbers, Pipefitters, and Steamfitters",0.5
+5315,Plumbers and heating and ventilating installers and repairers,49-9021.00,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",0.5
+5316,Carpenters and joiners,47-2031.00,Carpenters,1.0
+5317,"Glaziers, window fabricators and fitters",47-2121.00,Glaziers,1.0
+5319,Construction and building trades n.e.c.,47-2061.00,Construction Laborers,0.5
+5319,Construction and building trades n.e.c.,49-9095.00,Manufactured Building and Mobile Home Installers,0.5
+5321,Plasterers,47-2161.00,Plasterers and Stucco Masons,0.5
+5321,Plasterers,47-2081.00,Drywall and Ceiling Tile Installers,0.5
+5322,Floorers and wall tilers,47-2044.00,Tile and Stone Setters,0.5
+5322,Floorers and wall tilers,47-2042.00,"Floor Layers, Except Carpet, Wood, and Hard Tiles",0.25
+5322,Floorers and wall tilers,47-2041.00,Carpet Installers,0.25
+5323,Painters and decorators,47-2141.00,"Painters, Construction and Maintenance",0.5
+5323,Painters and decorators,47-2142.00,Paperhangers,0.5
+5330,Construction and building trades supervisors,47-1011.00,First-Line Supervisors of Construction Trades and Extraction Workers,1.0
+5411,Upholsterers,51-6093.00,Upholsterers,1.0
+5412,Footwear and leather working trades,51-6041.00,Shoe and Leather Workers and Repairers,1.0
+5413,Tailors and dressmakers,51-6052.00,"Tailors, Dressmakers, and Custom Sewers",1.0
+5419,"Textiles, garments and related trades n.e.c.",51-6051.00,"Sewers, Hand",0.5
+5419,"Textiles, garments and related trades n.e.c.",51-6062.00,"Textile Cutting Machine Setters, Operators, and Tenders",0.1667
+5419,"Textiles, garments and related trades n.e.c.",51-6052.00,"Tailors, Dressmakers, and Custom Sewers",0.1667
+5419,"Textiles, garments and related trades n.e.c.",51-6092.00,Fabric and Apparel Patternmakers,0.1667
+5421,Pre-press technicians,51-5111.00,Prepress Technicians and Workers,1.0
+5422,Printers,51-5112.00,Printing Press Operators,1.0
+5423,Print finishing and binding workers,51-5113.00,Print Binding and Finishing Workers,1.0
+5431,Butchers,51-3021.00,Butchers and Meat Cutters,1.0
+5432,Bakers and flour confectioners,51-3011.00,Bakers,1.0
+5433,Fishmongers and poultry dressers,51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",1.0
+5434,Chefs,35-1011.00,Chefs and Head Cooks,1.0
+5435,Cooks,35-2014.00,"Cooks, Restaurant",0.5
+5435,Cooks,35-2012.00,"Cooks, Institution and Cafeteria",0.5
+5436,Catering and bar managers,11-9051.00,Food Service Managers,0.5
+5436,Catering and bar managers,35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,0.5
+5441,"Glass and ceramics makers, decorators and finishers",51-9195.04,"Glass Blowers, Molders, Benders, and Finishers",0.5
+5441,"Glass and ceramics makers, decorators and finishers",51-9195.05,"Potters, Manufacturing",0.5
+5442,Furniture makers and other craft woodworkers,51-7011.00,Cabinetmakers and Bench Carpenters,0.5
+5442,Furniture makers and other craft woodworkers,51-7021.00,Furniture Finishers,0.5
+5443,Florists,27-1023.00,Floral Designers,1.0
+5449,Other skilled trades n.e.c.,51-9071.00,Jewelers and Precious Stone and Metal Workers,0.5
+5449,Other skilled trades n.e.c.,27-1012.00,Craft Artists,0.1667
+5449,Other skilled trades n.e.c.,51-9194.00,Etchers and Engravers,0.1667
+5449,Other skilled trades n.e.c.,49-9063.00,Musical Instrument Repairers and Tuners,0.1667
+6111,Early education and childcare assistants,39-9011.00,Childcare Workers,1.0
+6112,Teaching assistants,25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",1.0
+6113,Educational support assistants,25-9043.00,"Teaching Assistants, Special Education",1.0
+6114,Childminders,39-9011.00,Childcare Workers,1.0
+6116,Nannies and au pairs,39-9011.01,Nannies,1.0
+6117,Playworkers,39-9011.00,Childcare Workers,0.5
+6117,Playworkers,39-9032.00,Recreation Workers,0.5
+6121,Pest control officers,37-2021.00,Pest Control Workers,1.0
+6129,Animal care services occupations n.e.c,39-2021.00,Animal Caretakers,0.5
+6129,Animal care services occupations n.e.c,39-2011.00,Animal Trainers,0.5
+6131,Nursing auxiliaries and assistants,31-1131.00,Nursing Assistants,1.0
+6132,Ambulance staff (excluding paramedics),29-2042.00,Emergency Medical Technicians,0.5
+6132,Ambulance staff (excluding paramedics),53-3011.00,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",0.5
+6133,Dental nurses,31-9091.00,Dental Assistants,1.0
+6134,Houseparents and residential wardens,39-9041.00,Residential Advisors,0.5
+6134,Houseparents and residential wardens,39-1022.00,First-Line Supervisors of Personal Service Workers,0.5
+6135,Care workers and home carers,31-1122.00,Personal Care Aides,0.5
+6135,Care workers and home carers,31-1121.00,Home Health Aides,0.5
+6136,Senior care workers,31-1122.00,Personal Care Aides,0.5
+6136,Senior care workers,31-1121.00,Home Health Aides,0.5
+6137,Care escorts,31-1122.00,Personal Care Aides,0.5
+6137,Care escorts,53-6061.00,Passenger Attendants,0.5
+6138,"Undertakers, mortuary and crematorium assistants",39-4031.00,"Morticians, Undertakers, and Funeral Arrangers",0.5
+6138,"Undertakers, mortuary and crematorium assistants",39-4021.00,Funeral Attendants,0.5
+6211,Sports and leisure assistants,39-9032.00,Recreation Workers,0.5
+6211,Sports and leisure assistants,39-3091.00,Amusement and Recreation Attendants,0.5
+6212,Travel agents,41-3041.00,Travel Agents,1.0
+6213,Air travel assistants,53-2031.00,Flight Attendants,1.0
+6214,Rail travel assistants,53-6061.00,Passenger Attendants,1.0
+6219,Leisure and travel service occupations n.e.c.,39-7011.00,Tour Guides and Escorts,0.5
+6219,Leisure and travel service occupations n.e.c.,39-7012.00,Travel Guides,0.5
+6221,Hairdressers and barbers,39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",0.5
+6221,Hairdressers and barbers,39-5011.00,Barbers,0.5
+6222,Beauticians and related occupations,39-5094.00,Skincare Specialists,0.5
+6222,Beauticians and related occupations,39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",0.1667
+6222,Beauticians and related occupations,39-5092.00,Manicurists and Pedicurists,0.1667
+6222,Beauticians and related occupations,39-5091.00,"Makeup Artists, Theatrical and Performance",0.1667
+6231,Housekeepers and related occupations,35-2013.00,"Cooks, Private Household",0.5
+6231,Housekeepers and related occupations,37-2012.00,Maids and Housekeeping Cleaners,0.5
+6232,Caretakers,37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",0.5
+6232,Caretakers,49-9071.00,"Maintenance and Repair Workers, General",0.5
+6240,Cleaning and housekeeping managers and supervisors,37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,1.0
+6250,Bed and breakfast and guest house owners and proprietors,11-9081.00,Lodging Managers,1.0
+6311,Police community support officers,33-3051.00,Police and Sheriff's Patrol Officers,0.5
+6311,Police community support officers,33-1091.00,First-Line Supervisors of Security Workers,0.5
+6312,Parking and civil enforcement occupations,33-3041.00,Parking Enforcement Workers,1.0
+7111,Sales and retail assistants,41-2031.00,Retail Salespersons,1.0
+7112,Retail cashiers and check-out operators,41-2011.00,Cashiers,1.0
+7113,Telephone salespersons,41-9041.00,Telemarketers,1.0
+7114,Pharmacy and optical dispensing assistants,29-2052.00,Pharmacy Technicians,0.5
+7114,Pharmacy and optical dispensing assistants,31-9095.00,Pharmacy Aides,0.5
+7115,Vehicle and parts salespersons and advisers,41-2022.00,Parts Salespersons,0.5
+7115,Vehicle and parts salespersons and advisers,41-2031.00,Retail Salespersons,0.5
+7121,Collector salespersons and credit agents,41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",1.0
+7122,"Debt, rent and other cash collectors",43-3011.00,Bill and Account Collectors,1.0
+7123,Roundspersons and van salespersons,53-3031.00,Driver/Sales Workers,1.0
+7124,Market and street traders and assistants,41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",1.0
+7125,Visual merchandisers and related occupations,27-1026.00,Merchandise Displayers and Window Trimmers,1.0
+7129,Sales related occupations n.e.c.,41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",0.5
+7129,Sales related occupations n.e.c.,41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",0.25
+7129,Sales related occupations n.e.c.,41-9011.00,Demonstrators and Product Promoters,0.25
+7131,Shopkeepers and owners - retail and wholesale,41-1011.00,First-Line Supervisors of Retail Sales Workers,0.5
+7131,Shopkeepers and owners - retail and wholesale,41-2031.00,Retail Salespersons,0.5
+7132,Sales supervisors - retail and wholesale,41-1011.00,First-Line Supervisors of Retail Sales Workers,1.0
+7211,Call and contact centre occupations,43-4051.00,Customer Service Representatives,1.0
+7212,Telephonists,43-2011.00,"Switchboard Operators, Including Answering Service",0.5
+7212,Telephonists,43-2021.00,Telephone Operators,0.5
+7213,Communication operators,43-5031.00,Public Safety Telecommunicators,0.5
+7213,Communication operators,43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",0.5
+7214,Market research interviewers,43-4111.00,"Interviewers, Except Eligibility and Loan",1.0
+7219,Customer service occupations n.e.c.,43-4051.00,Customer Service Representatives,1.0
+7220,Customer service supervisors,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,1.0
+8111,"Food, drink and tobacco process operatives",51-3091.00,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",0.5
+8111,"Food, drink and tobacco process operatives",51-3092.00,Food Batchmakers,0.25
+8111,"Food, drink and tobacco process operatives",51-3093.00,Food Cooking Machine Operators and Tenders,0.25
+8112,Textile process operatives,51-6064.00,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",0.5
+8112,Textile process operatives,51-6063.00,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",0.25
+8112,Textile process operatives,51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,0.25
+8113,Chemical and related process operatives,51-8091.00,Chemical Plant and System Operators,0.5
+8113,Chemical and related process operatives,51-9011.00,Chemical Equipment Operators and Tenders,0.5
+8114,Plastics process operatives,51-4072.00,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",0.5
+8114,Plastics process operatives,51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",0.5
+8115,Metal making and treating process operatives,51-4051.00,Metal-Refining Furnace Operators and Tenders,0.5
+8115,Metal making and treating process operatives,51-4052.00,"Pourers and Casters, Metal",0.25
+8115,Metal making and treating process operatives,51-4191.00,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",0.25
+8119,Process operatives n.e.c.,51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",0.5
+8119,Process operatives n.e.c.,51-9041.00,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",0.1667
+8119,Process operatives n.e.c.,51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",0.1667
+8119,Process operatives n.e.c.,51-9051.00,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",0.1667
+8120,Metal working machine operatives,51-4081.00,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.5
+8120,Metal working machine operatives,51-4033.00,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.125
+8120,Metal working machine operatives,51-4035.00,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",0.125
+8120,Metal working machine operatives,51-4034.00,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.125
+8120,Metal working machine operatives,51-4031.00,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",0.125
+8131,Paper and wood machine operatives,51-9196.00,"Paper Goods Machine Setters, Operators, and Tenders",0.5
+8131,Paper and wood machine operatives,51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",0.25
+8131,Paper and wood machine operatives,51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",0.25
+8132,Mining and quarry workers and related operatives,47-5023.00,"Earth Drillers, Except Oil and Gas",0.5
+8132,Mining and quarry workers and related operatives,47-5032.00,"Explosives Workers, Ordnance Handling Experts, and Blasters",0.125
+8132,Mining and quarry workers and related operatives,47-5041.00,Continuous Mining Machine Operators,0.125
+8132,Mining and quarry workers and related operatives,47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",0.125
+8132,Mining and quarry workers and related operatives,53-7011.00,Conveyor Operators and Tenders,0.125
+8133,Energy plant operatives,51-8013.00,Power Plant Operators,0.5
+8133,Energy plant operatives,51-8021.00,Stationary Engineers and Boiler Operators,0.5
+8134,Water and sewerage plant operatives,51-8031.00,Water and Wastewater Treatment Plant and System Operators,1.0
+8135,Printing machine assistants,51-5112.00,Printing Press Operators,1.0
+8139,Plant and machine operatives n.e.c.,51-4031.00,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",0.5
+8139,Plant and machine operatives n.e.c.,51-4081.00,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.5
+8141,Assemblers (electrical and electronic products),51-2022.00,Electrical and Electronic Equipment Assemblers,1.0
+8142,Assemblers (vehicles and metal goods),51-2031.00,Engine and Other Machine Assemblers,0.5
+8142,Assemblers (vehicles and metal goods),51-2092.00,Team Assemblers,0.5
+8143,Routine inspectors and testers,51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",1.0
+8144,"Weighers, graders and sorters",51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",0.5
+8144,"Weighers, graders and sorters",45-2041.00,"Graders and Sorters, Agricultural Products",0.5
+8145,"Tyre, exhaust and windscreen fitters",49-3093.00,Tire Repairers and Changers,0.5
+8145,"Tyre, exhaust and windscreen fitters",49-3022.00,Automotive Glass Installers and Repairers,0.5
+8146,Sewing machinists,51-6031.00,Sewing Machine Operators,1.0
+8149,Assemblers and routine operatives n.e.c.,51-2092.00,Team Assemblers,1.0
+8151,"Scaffolders, stagers and riggers",49-9096.00,Riggers,1.0
+8152,Road construction operatives,47-4051.00,Highway Maintenance Workers,0.5
+8152,Road construction operatives,47-2071.00,"Paving, Surfacing, and Tamping Equipment Operators",0.5
+8153,Rail construction and maintenance operatives,47-4061.00,Rail-Track Laying and Maintenance Equipment Operators,1.0
+8159,Construction operatives n.e.c.,47-2061.00,Construction Laborers,1.0
+8160,"Production, factory and assembly supervisors",51-1011.00,First-Line Supervisors of Production and Operating Workers,1.0
+8211,Heavy and large goods vehicle drivers,53-3032.00,Heavy and Tractor-Trailer Truck Drivers,1.0
+8212,Bus and coach drivers,53-3052.00,"Bus Drivers, Transit and Intercity",0.5
+8212,Bus and coach drivers,53-3051.00,"Bus Drivers, School",0.5
+8213,Taxi and cab drivers and chauffeurs,53-3054.00,Taxi Drivers,0.5
+8213,Taxi and cab drivers and chauffeurs,53-3053.00,Shuttle Drivers and Chauffeurs,0.5
+8214,Delivery drivers and couriers,53-3033.00,Light Truck Drivers,0.5
+8214,Delivery drivers and couriers,43-5021.00,Couriers and Messengers,0.5
+8215,Driving instructors,25-3021.00,Self-Enrichment Teachers,1.0
+8219,Road transport drivers n.e.c.,53-3053.00,Shuttle Drivers and Chauffeurs,1.0
+8221,Crane drivers,53-7021.00,Crane and Tower Operators,1.0
+8222,Fork-lift truck drivers,53-7051.00,Industrial Truck and Tractor Operators,1.0
+8229,Mobile machine drivers and operatives n.e.c.,47-2073.00,Operating Engineers and Other Construction Equipment Operators,0.5
+8229,Mobile machine drivers and operatives n.e.c.,47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",0.5
+8231,Train and tram drivers,53-4011.00,Locomotive Engineers,0.5
+8231,Train and tram drivers,53-4041.00,Subway and Streetcar Operators,0.5
+8232,Marine and waterways transport operatives,53-5011.00,Sailors and Marine Oilers,1.0
+8233,Air transport operatives,53-6032.00,Aircraft Service Attendants,0.5
+8233,Air transport operatives,53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",0.5
+8234,Rail transport operatives,53-4022.00,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",0.5
+8234,Rail transport operatives,53-4031.00,Railroad Conductors and Yardmasters,0.5
+8239,Other drivers and transport operatives n.e.c.,53-6011.00,Bridge and Lock Tenders,0.5
+8239,Other drivers and transport operatives n.e.c.,53-5011.00,Sailors and Marine Oilers,0.25
+8239,Other drivers and transport operatives n.e.c.,53-5022.00,Motorboat Operators,0.25
+9111,Farm workers,45-2093.00,"Farmworkers, Farm, Ranch, and Aquacultural Animals",0.5
+9111,Farm workers,45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",0.5
+9112,Forestry and related workers,45-4011.00,Forest and Conservation Workers,1.0
+9119,Fishing and other elementary agriculture occupations n.e.c.,45-2093.00,"Farmworkers, Farm, Ranch, and Aquacultural Animals",0.5
+9119,Fishing and other elementary agriculture occupations n.e.c.,45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",0.25
+9119,Fishing and other elementary agriculture occupations n.e.c.,45-3031.00,Fishing and Hunting Workers,0.25
+9121,Groundworkers,47-2061.00,Construction Laborers,0.5
+9121,Groundworkers,47-2151.00,Pipelayers,0.5
+9129,Elementary construction occupations n.e.c.,47-2061.00,Construction Laborers,0.5
+9129,Elementary construction occupations n.e.c.,47-3012.00,Helpers--Carpenters,0.5
+9131,Industrial cleaning process occupations,53-7061.00,Cleaners of Vehicles and Equipment,0.5
+9131,Industrial cleaning process occupations,51-9192.00,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",0.5
+9132,"Packers, bottlers, canners and fillers",53-7064.00,"Packers and Packagers, Hand",0.5
+9132,"Packers, bottlers, canners and fillers",51-9111.00,Packaging and Filling Machine Operators and Tenders,0.5
+9139,Elementary process plant occupations n.e.c.,51-9198.00,Helpers--Production Workers,0.5
+9139,Elementary process plant occupations n.e.c.,53-7063.00,Machine Feeders and Offbearers,0.5
+9211,"Postal workers, mail sorters and messengers",43-5052.00,Postal Service Mail Carriers,0.5
+9211,"Postal workers, mail sorters and messengers",43-5053.00,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",0.5
+9219,Elementary administration occupations n.e.c.,43-9061.00,"Office Clerks, General",0.5
+9219,Elementary administration occupations n.e.c.,43-9071.00,"Office Machine Operators, Except Computer",0.5
+9221,Window cleaners,37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",1.0
+9222,Street cleaners,37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",0.5
+9222,Street cleaners,53-7081.00,Refuse and Recyclable Material Collectors,0.5
+9223,Cleaners and domestics,37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",0.5
+9223,Cleaners and domestics,37-2012.00,Maids and Housekeeping Cleaners,0.5
+9224,"Launderers, dry cleaners and pressers",51-6011.00,Laundry and Dry-Cleaning Workers,0.5
+9224,"Launderers, dry cleaners and pressers",51-6021.00,"Pressers, Textile, Garment, and Related Materials",0.5
+9225,Refuse and salvage occupations,53-7081.00,Refuse and Recyclable Material Collectors,0.5
+9225,Refuse and salvage occupations,53-7062.04,Recycling and Reclamation Workers,0.5
+9226,Vehicle valeters and cleaners,53-7061.00,Cleaners of Vehicles and Equipment,1.0
+9229,Elementary cleaning occupations n.e.c.,37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",0.5
+9229,Elementary cleaning occupations n.e.c.,37-2012.00,Maids and Housekeeping Cleaners,0.5
+9231,Security guards and related occupations,33-9032.00,Security Guards,1.0
+9232,School midday and crossing patrol occupations,33-9091.00,Crossing Guards and Flaggers,0.5
+9232,School midday and crossing patrol occupations,33-9094.00,School Bus Monitors,0.5
+9233,Exam invigilators,25-3031.00,"Substitute Teachers, Short-Term",0.5
+9233,Exam invigilators,25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",0.5
+9241,Shelf fillers,53-7065.00,Stockers and Order Fillers,1.0
+9249,Elementary sales occupations n.e.c.,53-7065.00,Stockers and Order Fillers,0.5
+9249,Elementary sales occupations n.e.c.,39-3031.00,"Ushers, Lobby Attendants, and Ticket Takers",0.5
+9251,Elementary storage supervisors,53-1042.00,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",1.0
+9252,Warehouse operatives,53-7065.00,Stockers and Order Fillers,0.5
+9252,Warehouse operatives,53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",0.5
+9253,Delivery operatives,53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",0.5
+9253,Delivery operatives,53-3033.00,Light Truck Drivers,0.5
+9259,Elementary storage occupations n.e.c.,53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",1.0
+9261,Bar and catering supervisors,35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,1.0
+9262,Hospital porters,31-1132.00,Orderlies,1.0
+9263,Kitchen and catering assistants,35-2021.00,Food Preparation Workers,0.5
+9263,Kitchen and catering assistants,35-9021.00,Dishwashers,0.5
+9264,Waiters and waitresses,35-3031.00,Waiters and Waitresses,1.0
+9265,Bar staff,35-3011.00,Bartenders,1.0
+9266,Coffee shop workers,35-3023.01,Baristas,1.0
+9267,Leisure and theme park attendants,39-3091.00,Amusement and Recreation Attendants,1.0
+9269,Other elementary services occupations n.e.c.,39-3031.00,"Ushers, Lobby Attendants, and Ticket Takers",0.5
+9269,Other elementary services occupations n.e.c.,39-3093.00,"Locker Room, Coatroom, and Dressing Room Attendants",0.25
+9269,Other elementary services occupations n.e.c.,39-3091.00,Amusement and Recreation Attendants,0.25
