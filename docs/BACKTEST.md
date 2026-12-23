@@ -58,4 +58,4 @@ ONS's job list changed in 2021. The 2013 counts were moved to the new list with 
 
 The scores were carried from US jobs to UK occupations, which adds error to both.
 
-An earlier US version of this test, under the tag `us-version`, reached the same verdict for 2015–25: their score predicted and this one did not. It had no earlier period to compare with.
+An [earlier US version](https://github.com/rchards/automation-cost-model/blob/e78bae0965d4587d1f483d3950c73bb36a7b2e35/docs/BACKTEST.md) of this test reached the same verdict for 2015–25: their score predicted and this one did not. It had no earlier period to compare with.

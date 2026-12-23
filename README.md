@@ -56,7 +56,7 @@ One input has to be downloaded by hand: `robot_exposure_tasks.csv` (95 MB), from
 | `backtest/` | The plan, the code, the full output and the data behind it |
 | `docs/` | [Method](docs/METHOD.md), [backtest](docs/BACKTEST.md), [limits](docs/LIMITS.md) and [sources](docs/SOURCES.md) |
 
-An earlier version covered 923 US jobs. It is kept under the tag `us-version`. A companion, [onet-tasks-uk](https://github.com/rchards/onet-tasks-uk), carries the AI test results alone over to UK occupations.
+An earlier version covered 923 US jobs. It is kept in the history, at [commit e78bae0](https://github.com/rchards/automation-cost-model/tree/e78bae0965d4587d1f483d3950c73bb36a7b2e35). A companion, [onet-tasks-uk](https://github.com/rchards/onet-tasks-uk), carries the AI test results alone over to UK occupations.
 
 ## Credit and licence
 
